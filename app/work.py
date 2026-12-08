@@ -7,7 +7,7 @@
          job's settings and returns the results as a JSON string (dicts would reach JavaScript as Maps).
          Datum (a JSON string): id, ra, dec, grz_pixscale, ebv, seed, urls {grz, w12, w34, galex}, stars (list or null),
          settings {bands, expansion_factor, annulus_inner, annulus_outer, min_semimaj_arcsec, star_removal,
-         protect_arcsec, version}.
+         protect_arcsec, version, caapr_compat}.
 @author  Dan Desjardins, with Claude
 @date    2026-12-08
 """
@@ -78,7 +78,8 @@ async def measure(datum):
                            expansion_factor=float(cfg.get('expansion_factor', 1.25)),
                            version=str(cfg.get('version', '2020')),
                            stars=d.get('stars') if star_removal else None,
-                           protect_arcsec=float(cfg.get('protect_arcsec', 30.0)))
+                           protect_arcsec=float(cfg.get('protect_arcsec', 30.0)),
+                           caapr_compat=bool(cfg.get('caapr_compat', False)))
     ebv = float(d.get('ebv') or 0.0)
     for p in res['photometry']:
         zp, r_ext = S.BANDS[p['band_name']][5], S.BANDS[p['band_name']][6]

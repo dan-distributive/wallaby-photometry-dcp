@@ -183,6 +183,8 @@
         <div class="row"><span>Protect radius (&quot;)</span><input type="number" id="protect" value="30" min="0" max="300" step="5" /></div>
         <p class="help">Around the galaxy centre only astrometric stars are removed (Gaia also lists bright knots).</p>
         <div class="row"><span>CAAPR behaviour</span><select id="version"><option value="2020">4adead7 (2020, DustPedia)</option><option value="master">master (drops bands on flat skies)</option></select></div>
+        <div class="row"><span>CAAPR-compatible</span><select id="caaprCompat"><option value="off">off</option><option value="on">on</option></select></div>
+        <p class="help">On: also reproduce CAAPR 4adead7's quirks, such as silently dropping a band whose shape fit fails, to match its published numbers.</p>
         <div class="row"><span>Random sky apertures</span><span class="fixed">100 (fixed)</span></div>
         <div class="row"><span>Polynomial sky</span><span class="fixed">5th order, if it helps (fixed)</span></div>
       </div>

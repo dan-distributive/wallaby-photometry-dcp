@@ -293,6 +293,7 @@ function settings()
     expansion_factor: n('expansion', 1.25), annulus_inner: n('annIn', 1.25), annulus_outer: n('annOut', 1.601),
     min_semimaj_arcsec: n('minSemimaj', 6), star_removal: $('stars').value === 'on' && state.mode === 'demo',
     protect_arcsec: n('protect', 30), version: $('version').value === 'master' ? 'master' : '2020',
+    caapr_compat: $('caaprCompat').value === 'on',
   };
 }
 function replicates()
@@ -518,7 +519,7 @@ async function deploy()
   const setBar = () => { $('barFill').style.width = `${(100 * done / slices.length).toFixed(1)}%`; };
   setBar();
   const cfg = settings();
-  log(`deploying ${slices.length} slice(s): ${cfg.bands.length} bands, expansion ${cfg.expansion_factor}, annulus ${cfg.annulus_inner} to ${cfg.annulus_outer}, stars ${cfg.star_removal ? 'removed' : 'kept'}${state.mode === 'live' ? ', live cutouts' : ''}${SIMULATE ? ' (dry run)' : ''}`);
+  log(`deploying ${slices.length} slice(s): ${cfg.bands.length} bands, expansion ${cfg.expansion_factor}, annulus ${cfg.annulus_inner} to ${cfg.annulus_outer}, stars ${cfg.star_removal ? 'removed' : 'kept'}${cfg.caapr_compat ? ', CAAPR-compatible' : ''}${state.mode === 'live' ? ', live cutouts' : ''}${SIMULATE ? ' (dry run)' : ''}`);
   const backend = SIMULATE ? SimBackend : RealBackend;
   try
   {
@@ -911,7 +912,7 @@ async function start()
   });
   $('selNone').addEventListener('click', () => { state.selected.clear(); renderChooser(); });
   $('seedMode').addEventListener('change', () => { $('seed').disabled = $('seedMode').value !== 'fixed'; });
-  for (const id of ['replicates', 'expansion', 'annIn', 'annOut', 'minSemimaj', 'protect', 'stars', 'version'])
+  for (const id of ['replicates', 'expansion', 'annIn', 'annOut', 'minSemimaj', 'protect', 'stars', 'version', 'caaprCompat'])
     $(id).addEventListener('input', updateEstimate);
   $('addCg').addEventListener('click', () => cgRow());
   $('deployBtn').addEventListener('click', deploy);

@@ -9,3 +9,4 @@ pyodide-test/time*.err
 pyodide-test/package-lock.json
 .DS_Store
 app/build/
+results-dcp/

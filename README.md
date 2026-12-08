@@ -32,7 +32,17 @@ On 20 WALLABY galaxies in 9 bands, against real CAAPR run under Python 2.7:
 
 ## Running a job
 
-From the launcher: choose galaxies, set bands and aperture options, give a compute group, deploy. Jobs
+From Python, with the [DCP Python SDK](https://docs.dcp.dev) (`pip install dcp`, keystores in `~/.dcp`):
+
+```sh
+python launch_dcp.py J130555+033208 J130315-193958      # or --all for the 20 demo galaxies
+```
+
+The work function is plain Python; `wallaby_phot` travels in `job.fs`, and the client sends each galaxy's
+cutout bytes in its slice, so workers need no network access. Set `DCP_GROUP=<attachKey>:<attachSecret>`
+for a compute group. Results land in `results-dcp/`.
+
+From the browser launcher: choose galaxies, set bands and aperture options, give a compute group, deploy. Jobs
 use DCP's Pyodide worktime (`job.worktime = 'pyodide'`), with `wallaby_phot` shipped as a gzipped tar
 image in the job arguments. Workers need `people.distributive.network` in their allowed origins (and
 `www.legacysurvey.org` for live cutouts).

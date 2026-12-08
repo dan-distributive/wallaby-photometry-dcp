@@ -1,0 +1,116 @@
+{
+ "status": "ok", 
+ "seconds": 390.37019300460815, 
+ "seed": 842150201, 
+ "full": {
+  "aperture": [
+   {
+    "band_name": "u'WISE_3.4'", 
+    "opt_semimaj_arcsec": "31.479411721078453", 
+    "opt_axial_ratio": "2.1784248842224163", 
+    "opt_angle": "75.849610087007"
+   }, 
+   {
+    "band_name": "u'WISE_22'", 
+    "opt_semimaj_arcsec": "0.0", 
+    "opt_axial_ratio": "1.0", 
+    "opt_angle": "0.0"
+   }, 
+   {
+    "band_name": "u'DECaLS_z'", 
+    "opt_semimaj_arcsec": "21.69868084230107", 
+    "opt_axial_ratio": "2.915515792952347", 
+    "opt_angle": "68.13317189208486"
+   }, 
+   {
+    "band_name": "u'WISE_4.6'", 
+    "opt_semimaj_arcsec": "13.418490614009064", 
+    "opt_axial_ratio": "1.0000000000000016", 
+    "opt_angle": "-7.493941019869601"
+   }, 
+   {
+    "band_name": "u'GALEX_FUV'", 
+    "opt_semimaj_arcsec": "5.572871813407011", 
+    "opt_axial_ratio": "1.013071155406811", 
+    "opt_angle": "2.6187088394425827e-14"
+   }, 
+   {
+    "band_name": "u'DECaLS_r'", 
+    "opt_semimaj_arcsec": "33.12768459345537", 
+    "opt_axial_ratio": "2.1981796094131614", 
+    "opt_angle": "74.97575829959507"
+   }, 
+   {
+    "band_name": "u'GALEX_NUV'", 
+    "opt_semimaj_arcsec": "27.043055964347023", 
+    "opt_axial_ratio": "3.4171208816446623", 
+    "opt_angle": "76.27389184870218"
+   }, 
+   {
+    "band_name": "u'WISE_12'", 
+    "opt_semimaj_arcsec": "0.0", 
+    "opt_axial_ratio": "1.0", 
+    "opt_angle": "0.0"
+   }, 
+   {
+    "band_name": "u'DECaLS_g'", 
+    "opt_semimaj_arcsec": "38.7334903286985", 
+    "opt_axial_ratio": "2.7317618786670654", 
+    "opt_angle": "75.87136514811667"
+   }
+  ], 
+  "combined": [
+   "48.41686291087313", 
+   "2.5790573442547595", 
+   "75.76778917420422"
+  ], 
+  "photom": [
+   {
+    "band_name": "u'WISE_3.4'", 
+    "ap_sum": "4715.943006236106", 
+    "ap_error": "309.5730882040421"
+   }, 
+   {
+    "band_name": "u'WISE_22'", 
+    "ap_sum": "459741.39393138885", 
+    "ap_error": "115782.84867628156"
+   }, 
+   {
+    "band_name": "u'DECaLS_z'", 
+    "ap_sum": "728.756127998884", 
+    "ap_error": "16.90868638108746"
+   }, 
+   {
+    "band_name": "u'WISE_4.6'", 
+    "ap_sum": "4542.376770763891", 
+    "ap_error": "383.9504373840836"
+   }, 
+   {
+    "band_name": "u'GALEX_FUV'", 
+    "ap_sum": "0.7334111631698761", 
+    "ap_error": "0.03782112264668878"
+   }, 
+   {
+    "band_name": "u'DECaLS_r'", 
+    "ap_sum": "441.02963872889455", 
+    "ap_error": "6.288569848912282"
+   }, 
+   {
+    "band_name": "u'GALEX_NUV'", 
+    "ap_sum": "3.1807618886505225", 
+    "ap_error": "0.10472750179039987"
+   }, 
+   {
+    "band_name": "u'WISE_12'", 
+    "ap_sum": "13078.954102277756", 
+    "ap_error": "8683.551461560894"
+   }, 
+   {
+    "band_name": "u'DECaLS_g'", 
+    "ap_sum": "252.8661665040015", 
+    "ap_error": "3.494098403442167"
+   }
+  ]
+ }, 
+ "exceptions": []
+}

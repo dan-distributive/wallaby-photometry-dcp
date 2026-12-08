@@ -1,0 +1,223 @@
+/home/ubuntu/mm/envs/caapr/lib/python2.7/site-packages/matplotlib/cbook/deprecation.py:107: MatplotlibDeprecationWarning: The mpl_toolkits.axes_grid module was deprecated in version 2.1. Use mpl_toolkits.axes_grid1 and mpl_toolkits.axisartist provies the same functionality instead.
+  warnings.warn(message, mplDeprecation, stacklevel=1)
+08/12/2026 07:17:36.442   Welcome to PTS
+08/12/2026 07:17:36.635 ! RuntimeWarning: invalid value encountered in sqrt [file:/home/ubuntu/ChrisFuncs/ChrisFuncs/Photom.py, line:679]
+08/12/2026 07:17:36.753 ! RuntimeWarning: invalid value encountered in greater [file:/home/ubuntu/CAAPR/CAAPR/CAAPR_Pipeline/CAAPR_Pipeline.py, line:396]
+08/12/2026 07:17:36.755 ! AstropyUserWarning: Model is linear in parameters; consider using linear fitting methods. [file:/home/ubuntu/mm/envs/caapr/lib/python2.7/site-packages/astropy/modeling/fitting.py, line:1243]
+[CAAPR] Warning: Output directory already exists; some files may be overridden
+[CAAPR] 1 target objects to be processed.
+[J130718-130903] Processing target J130718-130903.
+[J130718-130903_WISE_3.4] Reading in FITS data.
+[J130718-130903_WISE_3.4] Determining properties of map.
+[J130718-130903_WISE_3.4] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J130718-130903_WISE_3.4] Making preliminary per-pixel noise measurement.
+[J130718-130903_WISE_3.4] Finding contiguous significant pixels around target.
+[J130718-130903_WISE_3.4] Fitting ellipse to perimeter of contiguous significant pixels.
+[J130718-130903_WISE_22] Reading in FITS data.
+[J130718-130903_WISE_22] Determining properties of map.
+[J130718-130903_WISE_22] No aperture fitting required from this source in this band.
+[J130718-130903_DECaLS_z] Reading in FITS data.
+[J130718-130903_DECaLS_z] Determining properties of map.
+[J130718-130903_DECaLS_z] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J130718-130903_DECaLS_z] Making preliminary per-pixel noise measurement.
+[J130718-130903_DECaLS_z] Finding contiguous significant pixels around target.
+[J130718-130903_DECaLS_z] Fitting ellipse to perimeter of contiguous significant pixels.
+[J130718-130903_DECaLS_z] Ellipse angle: 2.619e-14 degrees; Ellipse axial ratio: 1.011.
+[J130718-130903_DECaLS_z] Determining if (and how) background is significnatly variable.
+[J130718-130903_DECaLS_z] Background is not significnatly variable; leaving image unaltered.
+[J130718-130903_DECaLS_z] Commencing determination of appropriate size for source aperture.
+[J130718-130903_DECaLS_z] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J130718-130903_DECaLS_z] No NaN pixels within coverage area; convolving using quick method.
+[J130718-130903_DECaLS_z] Constructing arrays of transposed radial coordinates.
+[J130718-130903_DECaLS_z] Finding size of target source with coarse analysis.
+[J130718-130903_DECaLS_z] Course analysis finds that radial SNR=2 between semi-major axes of 2.009 and 2.110 arcseconds.
+[J130718-130903_DECaLS_z] Refining size of target source with more precise analysis.
+[J130718-130903_DECaLS_z] Precision analysis finds that radial SNR=2 at semi-major axis of 2.107 arcseconds.
+[J130718-130903_WISE_4.6] Reading in FITS data.
+[J130718-130903_WISE_4.6] Determining properties of map.
+[J130718-130903_WISE_4.6] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J130718-130903_WISE_4.6] Making preliminary per-pixel noise measurement.
+[J130718-130903_WISE_4.6] Finding contiguous significant pixels around target.
+[J130718-130903_WISE_4.6] Fitting ellipse to perimeter of contiguous significant pixels.
+[J130718-130903_WISE_4.6] Ellipse angle: -7.494 degrees; Ellipse axial ratio: 1.000.
+[J130718-130903_WISE_4.6] Determining if (and how) background is significnatly variable.
+[J130718-130903_WISE_4.6] Background is not significnatly variable; leaving image unaltered.
+[J130718-130903_WISE_4.6] Commencing determination of appropriate size for source aperture.
+[J130718-130903_WISE_4.6] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J130718-130903_WISE_4.6] No NaN pixels within coverage area; convolving using quick method.
+[J130718-130903_WISE_4.6] Constructing arrays of transposed radial coordinates.
+[J130718-130903_WISE_4.6] Finding size of target source with coarse analysis.
+[J130718-130903_WISE_4.6] Course analysis finds that radial SNR=2 between semi-major axes of 13.18 and 13.84 arcseconds.
+[J130718-130903_WISE_4.6] Refining size of target source with more precise analysis.
+[J130718-130903_WISE_4.6] Precision analysis finds that radial SNR=2 at semi-major axis of 13.64 arcseconds.
+[J130718-130903_GALEX_FUV] Reading in FITS data.
+[J130718-130903_GALEX_FUV] Determining properties of map.
+[J130718-130903_GALEX_FUV] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J130718-130903_GALEX_FUV] Making preliminar08/12/2026 07:17:37.618 ! RuntimeWarning: Mean of empty slice. [file:/home/ubuntu/mm/envs/caapr/lib/python2.7/site-packages/numpy/core/fromnumeric.py, line:3118]
+08/12/2026 07:17:37.619 ! RuntimeWarning: invalid value encountered in true_divide [file:/home/ubuntu/mm/envs/caapr/lib/python2.7/site-packages/numpy/core/_methods.py, line:85]
+08/12/2026 07:17:37.619 ! RuntimeWarning: Degrees of freedom <= 0 for slice [file:/home/ubuntu/mm/envs/caapr/lib/python2.7/site-packages/numpy/core/_methods.py, line:140]
+08/12/2026 07:17:37.619 ! RuntimeWarning: invalid value encountered in true_divide [file:/home/ubuntu/mm/envs/caapr/lib/python2.7/site-packages/numpy/core/_methods.py, line:110]
+08/12/2026 07:17:37.619 ! RuntimeWarning: invalid value encountered in true_divide [file:/home/ubuntu/mm/envs/caapr/lib/python2.7/site-packages/numpy/core/_methods.py, line:132]
+08/12/2026 07:17:37.996 ! RuntimeWarning: invalid value encountered in greater_equal [file:/home/ubuntu/ChrisFuncs/ChrisFuncs/Photom.py, line:576]
+08/12/2026 07:17:38.227 ! RuntimeWarning: invalid value encountered in less [file:/home/ubuntu/CAAPR/CAAPR/CAAPR_Pipeline/CAAPR_Pipeline.py, line:429]
+08/12/2026 07:17:38.276 ! RuntimeWarning: invalid value encountered in less [file:/home/ubuntu/CAAPR/CAAPR/CAAPR_Pipeline/CAAPR_Pipeline.py, line:435]
+y per-pixel noise measurement.
+[J130718-130903_GALEX_FUV] Finding contiguous significant pixels around target.
+[J130718-130903_GALEX_FUV] Fitting ellipse to perimeter of contiguous significant pixels.
+[J130718-130903_GALEX_FUV] Ellipse angle: 2.619e-14 degrees; Ellipse axial ratio: 1.011.
+[J130718-130903_GALEX_FUV] Determining if (and how) background is significnatly variable.
+[J130718-130903_GALEX_FUV] Background is not significnatly variable; leaving image unaltered.
+[J130718-130903_GALEX_FUV] Commencing determination of appropriate size for source aperture.
+[J130718-130903_GALEX_FUV] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J130718-130903_GALEX_FUV] No NaN pixels within coverage area; convolving using quick method.
+[J130718-130903_GALEX_FUV] Constructing arrays of transposed radial coordinates.
+[J130718-130903_GALEX_FUV] Finding size of target source with coarse analysis.
+[J130718-130903_GALEX_FUV] Course analysis finds that radial SNR=2 between semi-major axes of 5.464 and 6.039 arcseconds.
+[J130718-130903_GALEX_FUV] Refining size of target source with more precise analysis.
+[J130718-130903_GALEX_FUV] Precision analysis finds that radial SNR=2 at semi-major axis of 5.993 arcseconds.
+[J130718-130903_GALEX_NUV] Reading in FITS data.
+[J130718-130903_GALEX_NUV] Determining properties of map.
+[J130718-130903_GALEX_NUV] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J130718-130903_GALEX_NUV] Making preliminary per-pixel noise measurement.
+[J130718-130903_GALEX_NUV] Finding contiguous significant pixels around target.
+[J130718-130903_GALEX_NUV] Fitting ellipse to perimeter of contiguous significant pixels.
+[J130718-130903_GALEX_NUV] Ellipse angle: 129.7 degrees; Ellipse axial ratio: 1.000.
+[J130718-130903_GALEX_NUV] Determining if (and how) background is significnatly variable.
+[J130718-130903_GALEX_NUV] Background is not significnatly variable; leaving image unaltered.
+[J130718-130903_GALEX_NUV] Commencing determination of appropriate size for source aperture.
+[J130718-130903_GALEX_NUV] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J130718-130903_GALEX_NUV] No NaN pixels within coverage area; convolving using quick method.
+[J130718-130903_GALEX_NUV] Constructing arrays of transposed radial coordinates.
+[J130718-130903_GALEX_NUV] Finding size of target source with coarse analysis.
+[J130718-130903_GALEX_NUV] Course analysis finds that radial SNR=2 between semi-major axes of 10.16 and 10.67 arcseconds.
+[J130718-130903_GALEX_NUV] Refining size of target source with more precise analysis.
+[J130718-130903_GALEX_NUV] Precision analysis finds that radial SNR=2 at semi-major axis of 10.67 arcseconds.
+[J130718-130903_WISE_12] Reading in FITS data.
+[J130718-130903_WISE_12] Determining properties of map.
+[J130718-130903_WISE_12] No aperture fitting required from this source in this band.
+[J130718-130903_DECaLS_g] Reading in FITS data.
+[J130718-130903_DECaLS_g] Determining properties of map.
+[J130718-130903_DECaLS_g] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J130718-130903_DECaLS_g] Making preliminary per-pixel noise measurement.
+[J130718-130903_DECaLS_g] Finding contiguous significant pixels around target.
+[J130718-130903_DECaLS_g] Fitting ellipse to perimeter of contiguous significant pixels.
+[J130718-130903_DECaLS_g] Ellipse angle: 2.619e-14 degrees; Ellipse axial ratio: 1.011.
+[J130718-130903_DECaLS_g] Determining if (and how) background is significnatly variable.
+[J130718-130903_DECaLS_g] Background is not significnatly variable; leaving image unaltered.
+[J130718-130903_DECaLS_g] Commencing determination of appropriate size for source aperture.
+[J130718-130903_DECaLS_g] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J130718-130903_DECaLS_g] NaN pixels within coverage area; convolving using slower NaN-compatible method.
+[J130718-130903_DECaLS_g] Constructing arrays of transposed radial coordinates.
+[J130718-130903_DECaLS_g] Find08/12/2026 07:17:38.720 ! RuntimeWarning: divide by zero encountered in divide [file:/home/ubuntu/ChrisFuncs/ChrisFuncs/Photom.py, line:259]
+08/12/2026 07:17:38.821 ! VisibleDeprecationWarning: Reading unicode strings without specifying the encoding argument is deprecated. Set the encoding, use None for the system default. [file:/home/ubuntu/CAAPR/CAAPR/CAAPR_Photom/CAAPR_Photom.py, line:178]
+ing size of target source with coarse analysis.
+[J130718-130903_DECaLS_g] Course analysis finds that radial SNR=2 between semi-major axes of 2.009 and 2.110 arcseconds.
+[J130718-130903_DECaLS_g] Refining size of target source with more precise analysis.
+[J130718-130903_DECaLS_g] Precision analysis finds that radial SNR=2 at semi-major axis of 2.108 arcseconds.
+[J130718-130903] Combining individual apertures from all bands to generate final aperture.
+[J130718-130903] Final ellipse semi-major axis: 16.58 arcsec; final ellipse angle: 1.901e-9  degrees; final ellipse axial ratio: 1.000.
+[J130718-130903] Writing apertures to file.
+[J130718-130903] Time taken performing aperture fitting: 2.191 seconds.
+[J130718-130903_WISE_3.4] Reading in FITS data.
+[J130718-130903_WISE_3.4] Determining properties of map.
+[J130718-130903_WISE_3.4] Determining if (and how) background is significnatly variable.
+[J130718-130903_WISE_3.4] Background is not significnatly variable; leaving image unaltered.
+[J130718-130903_WISE_3.4] Performing aperture photometry.
+[J130718-130903_WISE_3.4] Source flux is 1607 (in map units).
+[J130718-130903_WISE_3.4] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130718-130903_WISE_3.4] Aperture noise from current random apertures is 202.6 (in map units).
+[J130718-130903_WISE_3.4] Aperture noise successfully estimated using full-size randomly-placed sky apertures.
+[J130718-130903_WISE_3.4] Final aperture noise is 202.6 (in map units).
+[J130718-130903_WISE_3.4] Calibration uncertainty is 46.60 (in map units).
+[J130718-130903_WISE_3.4] Final source flux and uncertainty is 1607 +/- 207.9 (in map units).
+[J130718-130903_WISE_22] Reading in FITS data.
+[J130718-130903_WISE_22] Determining properties of map.
+[J130718-130903_WISE_22] Determining if (and how) background is significnatly variable.
+[J130718-130903_WISE_22] Background is not significnatly variable; leaving image unaltered.
+[J130718-130903_WISE_22] Performing aperture photometry.
+[J130718-130903_WISE_22] Source flux is 2.407e+5 (in map units).
+[J130718-130903_WISE_22] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130718-130903_WISE_22] Aperture noise from current random apertures is 1.193e+5 (in map units).
+[J130718-130903_WISE_22] Aperture noise successfully estimated using full-size randomly-placed sky apertures.
+[J130718-130903_WISE_22] Final aperture noise is 1.193e+5 (in map units).
+[J130718-130903_WISE_22] Calibration uncertainty is 1.348e+4 (in map units).
+[J130718-130903_WISE_22] Final source flux and uncertainty is 2.407e+5 +/- 1.201e+5 (in map units).
+[J130718-130903_DECaLS_z] Reading in FITS data.
+[J130718-130903_DECaLS_z] Determining properties of map.
+[J130718-130903_DECaLS_z] Determining if (and how) background is significnatly variable.
+[J130718-130903_DECaLS_z] Background is not significnatly variable; leaving image unaltered.
+[J130718-130903_DECaLS_z] Performing aperture photometry.
+[J130718-130903_DECaLS_z] Source flux is 284.1 (in map units).
+[J130718-130903_DECaLS_z] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130718-130903_DECaLS_z] Aperture noise from current random apertures is 11.57 (in map units).
+[J130718-130903_DECaLS_z] Aperture noise successfully estimated using full-size randomly-placed sky apertures.
+[J130718-130903_DECaLS_z] Final aperture noise is 11.57 (in map units).
+[J130718-130903_DECaLS_z] Calibration uncertainty is 2.841 (in map units).
+[J130718-130903_DECaLS_z] Final source flux and uncertainty is 284.1 +/- 11.92 (in map units).
+[J130718-130903_WISE_4.6] Reading in FITS data.
+[J130718-130903_WISE_4.6] Determining properties of map.
+[J130718-130903_WISE_4.6] Determining if (and how) background is significnatly variable.
+[J130718-130903_WISE_4.6] Background is not significnatly variable; leaving image unaltered.
+[J130718-130903_WISE_4.6] Performing aperture photometry.
+[J130718-130903_WISE_4.6] Source flux is 1576 (in map units).
+[J130718-130903_WISE_4.6] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130718-130903_WISE_4.6] Aperture noise from current random apertures is 345.3 (in map units).
+[J130718-130903_WISE_4.6] Aperture noise successfully estimated using full-size randomly-placed sky apertures.
+[J130718-130903_WISE_4.6] Final aperture noise is 345.3 (in map units).
+[J130718-130903_WISE_4.6] Calibration uncertainty is 53.57 (in map units).
+[J130718-130903_WISE_4.6] Final source flux and uncertainty is 1576 +/- 349.4 (in map units).
+[J130718-130903_GALEX_FUV] Reading in FITS data.
+[J130718-130903_GALEX_FUV] Determining properties of map.
+[J130718-130903_GALEX_FUV] Determining if (and how) background is significnatly variable.
+[J130718-130903_GALEX_FUV] Background is not significnatly variable; leaving image unaltered.
+[J130718-130903_GALEX_FUV] Performing aperture photometry.
+[J130718-130903_GALEX_FUV] Source flux is 0.4719 (in map units).
+[J130718-130903_GALEX_FUV] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130718-130903_GALEX_FUV] Aperture noise from current random apertures is 0.05280 (in map units).
+[J130718-130903_GALEX_FUV] Aperture noise successfully estimated using full-size randomly-placed sky apertures.
+[J130718-130903_GALEX_FUV] Final aperture noise is 0.05280 (in map units).
+[J130718-130903_GALEX_FUV] Calibration uncertainty is 0.02124 (in map units).
+[J130718-130903_GALEX_FUV] Final source flux and uncertainty is 0.4719 +/- 0.05691 (in map units).
+[J130718-130903_GALEX_NUV] Reading in FITS data.
+[J130718-130903_GALEX_NUV] Determining properties of map.
+[J130718-130903_GALEX_NUV] Determining if (and how) background is significnatly variable.
+[J130718-130903_GALEX_NUV] Background is not significnatly variable; leaving image unaltered.
+[J130718-130903_GALEX_NUV] Performing aperture photometry.
+[J130718-130903_GALEX_NUV] Source flux is 0.9934 (in map units).
+[J130718-130903_GALEX_NUV] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130718-130903_GALEX_NUV] Aperture noise from current random apertures is 0.1799 (in map units).
+[J130718-130903_GALEX_NUV] Aperture noise successfully estimated using full-size randomly-placed sky apertures.
+[J130718-130903_GALEX_NUV] Final aperture noise is 0.1799 (in map units).
+[J130718-130903_GALEX_NUV] Calibration uncertainty is 0.02682 (in map units).
+[J130718-130903_GALEX_NUV] Final source flux and uncertainty is 0.9934 +/- 0.1819 (in map units).
+[J130718-130903_WISE_12] Reading in FITS data.
+[J130718-130903_WISE_12] Determining properties of map.
+[J130718-130903_WISE_12] Determining if (and how) background is significnatly variable.
+[J130718-130903_WISE_12] Background is not significnatly variable; leaving image unaltered.
+[J130718-130903_WISE_12] Performing aperture photometry.
+[J130718-130903_WISE_12] Source flux is 4081 (in map units).
+[J130718-130903_WISE_12] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130718-130903_WISE_12] Aperture noise from current random apertures is 8025 (in map units).
+[J130718-130903_WISE_12] Aperture noise successfully estimated using full-size randomly-placed sky apertures.
+[J130718-130903_WISE_12] Final aperture noise is 8025 (in map units).
+[J130718-130903_WISE_12] Calibration uncertainty is 187.7 (in map units).
+[J130718-130903_WISE_12] Final source flux and uncertainty is 4081 +/- 8027 (in map units).
+[J130718-130903_DECaLS_g] Reading in FITS data.
+[J130718-130903_DECaLS_g] Determining properties of map.
+[J130718-130903_DECaLS_g] Determining if (and how) background is significnatly variable.
+[J130718-130903_DECaLS_g] Background is not significnatly variable; leaving image unaltered.
+[J130718-130903_DECaLS_g] Performing aperture photometry.
+[J130718-130903_DECaLS_g] Source flux is 91.44 (in map units).
+[J130718-130903_DECaLS_g] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130718-130903_DECaLS_g] Aperture noise from current random apertures is 2.849 (in map units).
+[J130718-130903_DECaLS_g] Aperture noise successfully estimated using full-size randomly-placed sky apertures.
+[J130718-130903_DECaLS_g] Final aperture noise is 2.8408/12/2026 07:18:08.345 ! VisibleDeprecationWarning: Reading unicode strings without specifying the encoding argument is deprecated. Set the encoding, use None for the system default. [file:/home/ubuntu/CAAPR/CAAPR/CAAPR_IO/CAAPR_IO.py, line:427]
+9 (in map units).
+[J130718-130903_DECaLS_g] Calibration uncertainty is 0.9144 (in map units).
+[J130718-130903_DECaLS_g] Final source flux and uncertainty is 91.44 +/- 2.992 (in map units).
+[J130718-130903] Writing photometry to file.
+[J130718-130903] Time taken performing actual photometry: 29.53 seconds.
+[J130718-130903] Total time taken for souce: 31.77 seconds.
+[J130718-130903] CAAPR estimated completion at: 07:18:08 Tue 08 Dec 2026.
+CAAPR-GALAXY J130718-130903 ok 31.9 s exceptions=1
+CAAPR-DONE

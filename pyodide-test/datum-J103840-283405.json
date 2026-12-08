@@ -1,0 +1,15 @@
+{
+ "id": "J103840-283405",
+ "ra": 159.6683349609375,
+ "dec": -28.568105697631836,
+ "grz_pixscale": 0.524,
+ "ebv": 0.0674,
+ "min_semimaj_arcsec": 6.0,
+ "seed": 859058229,
+ "urls": {
+  "grz": "https://www.legacysurvey.org/viewer/fits-cutout?ra=159.668335&dec=-28.568106&layer=ls-dr10&pixscale=0.524&size=827&bands=grz",
+  "w12": "https://www.legacysurvey.org/viewer/fits-cutout?ra=159.668335&dec=-28.568106&layer=unwise-neo7&pixscale=2.75&size=157&bands=12",
+  "w34": "https://www.legacysurvey.org/viewer/fits-cutout?ra=159.668335&dec=-28.568106&layer=unwise-w3w4&pixscale=2.75&size=157&bands=34",
+  "galex": "https://www.legacysurvey.org/viewer/fits-cutout?ra=159.668335&dec=-28.568106&layer=galex&pixscale=1.5&size=289&bands=nf"
+ }
+}

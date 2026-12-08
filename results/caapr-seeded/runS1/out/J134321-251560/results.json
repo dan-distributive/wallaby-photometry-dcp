@@ -1,0 +1,114 @@
+{
+ "status": "ok", 
+ "seconds": 144.29714608192444, 
+ "seed": 825570864, 
+ "full": {
+  "aperture": [
+   {
+    "band_name": "u'WISE_22'", 
+    "opt_semimaj_arcsec": "0.0", 
+    "opt_axial_ratio": "1.0", 
+    "opt_angle": "0.0"
+   }, 
+   {
+    "band_name": "u'DECaLS_z'", 
+    "opt_semimaj_arcsec": "2.68803230085565", 
+    "opt_axial_ratio": "1.0000000000000155", 
+    "opt_angle": "129.68285454673506"
+   }, 
+   {
+    "band_name": "u'WISE_4.6'", 
+    "opt_semimaj_arcsec": "5.542562584220408", 
+    "opt_axial_ratio": "1.0", 
+    "opt_angle": "0.0"
+   }, 
+   {
+    "band_name": "u'DECaLS_r'", 
+    "opt_semimaj_arcsec": "1.299038105676658", 
+    "opt_axial_ratio": "1.0", 
+    "opt_angle": "0.0"
+   }, 
+   {
+    "band_name": "u'WISE_12'", 
+    "opt_semimaj_arcsec": "0.0", 
+    "opt_axial_ratio": "1.0", 
+    "opt_angle": "0.0"
+   }, 
+   {
+    "band_name": "u'DECaLS_g'", 
+    "opt_semimaj_arcsec": "1.299038105676658", 
+    "opt_axial_ratio": "1.0", 
+    "opt_angle": "0.0"
+   }
+  ], 
+  "combined": [
+   "6.9282032302755105", 
+   "1.0000214289616791", 
+   "135.00003800729158"
+  ], 
+  "photom": [
+   {
+    "band_name": "u'WISE_3.4'", 
+    "ap_sum": "-8.367066785693169", 
+    "ap_error": "81.17322086793267"
+   }, 
+   {
+    "band_name": "u'WISE_22'", 
+    "ap_sum": "-26267.91323852539", 
+    "ap_error": "69785.59414750253"
+   }, 
+   {
+    "band_name": "u'DECaLS_z'", 
+    "ap_sum": "2.5619551884010434", 
+    "ap_error": "4.705444349998276"
+   }, 
+   {
+    "band_name": "u'WISE_4.6'", 
+    "ap_sum": "-57.00437441468239", 
+    "ap_error": "120.14035003745039"
+   }, 
+   {
+    "band_name": "u'GALEX_FUV'", 
+    "ap_sum": "nan", 
+    "ap_error": "nan"
+   }, 
+   {
+    "band_name": "u'DECaLS_r'", 
+    "ap_sum": "1.5023840207359171", 
+    "ap_error": "1.5081431467667308"
+   }, 
+   {
+    "band_name": "u'GALEX_NUV'", 
+    "ap_sum": "nan", 
+    "ap_error": "nan"
+   }, 
+   {
+    "band_name": "u'WISE_12'", 
+    "ap_sum": "-1806.2821884155273", 
+    "ap_error": "3830.9336747267325"
+   }, 
+   {
+    "band_name": "u'DECaLS_g'", 
+    "ap_sum": "0.6852309750211134", 
+    "ap_error": "0.6977662511988577"
+   }
+  ]
+ }, 
+ "exceptions": [
+  {
+   "band": "WISE_3.4", 
+   "traceback": "Traceback (most recent call last):\n  File \"tools_caapr_seeded.py\", line 31, in g\n    out = fn(source_dict, band_dict, kwargs_dict)\n  File \"/home/ubuntu/CAAPR/CAAPR/CAAPR_Aperture/CAAPR_Aperture.py\", line 72, in SubpipelineAperture\n    pod = ApertureShape(pod)\n  File \"/home/ubuntu/CAAPR/CAAPR/CAAPR_Aperture/CAAPR_Aperture.py\", line 162, in ApertureShape\n    if verbose: print '['+pod['id']+'] Ellipse angle: '+str(ChrisFuncs.FromGitHub.randlet.ToPrecision(opt_angle,4))+' degrees; Ellipse axial ratio: '+str(ChrisFuncs.FromGitHub.randlet.ToPrecision(opt_axial_ratio,4))+'.'\n  File \"/home/ubuntu/ChrisFuncs/ChrisFuncs/FromGitHub/randlet.py\", line 5, in ToPrecision\n    return to_precision(x,p)\n  File \"/home/ubuntu/ChrisFuncs/ChrisFuncs/FromGitHub/randlet.py\", line 26, in to_precision\n    e = int(math.log10(x))\nValueError: cannot convert float NaN to integer\n", 
+   "stage": "aperture"
+  }, 
+  {
+   "band": "GALEX_FUV", 
+   "traceback": "Traceback (most recent call last):\n  File \"tools_caapr_seeded.py\", line 31, in g\n    out = fn(source_dict, band_dict, kwargs_dict)\n  File \"/home/ubuntu/CAAPR/CAAPR/CAAPR_Aperture/CAAPR_Aperture.py\", line 88, in SubpipelineAperture\n    pod = ApertureSize(pod, band_dict)\n  File \"/home/ubuntu/CAAPR/CAAPR/CAAPR_Aperture/CAAPR_Aperture.py\", line 252, in ApertureSize\n    ann_brute_snr = AnnulusSNR([ann_brute_range[i]], pod, pod['cutout'], ann_brute_width, i_trans, j_trans, False)\n  File \"/home/ubuntu/CAAPR/CAAPR/CAAPR_Aperture/CAAPR_Aperture.py\", line 187, in AnnulusSNR\n    sig_annulus = ChrisFuncs.Photom.AnnulusQuickSum(cutout, semimaj, width, pod['opt_axial_ratio'], pod['opt_angle'], pod['centre_i'], pod['centre_j'], i_trans, j_trans)\n  File \"/home/ubuntu/ChrisFuncs/ChrisFuncs/Photom.py\", line 186, in AnnulusQuickSum\n    annulus_where = np.where( (ellipse_check_outer<=1) & (ellipse_check_inner>1) & (np.isnan(array)==False) )\nValueError: operands could not be broadcast together with shapes (10,10) (480,480) \n", 
+   "stage": "aperture"
+  }, 
+  {
+   "band": "GALEX_NUV", 
+   "traceback": "Traceback (most recent call last):\n  File \"tools_caapr_seeded.py\", line 31, in g\n    out = fn(source_dict, band_dict, kwargs_dict)\n  File \"/home/ubuntu/CAAPR/CAAPR/CAAPR_Aperture/CAAPR_Aperture.py\", line 88, in SubpipelineAperture\n    pod = ApertureSize(pod, band_dict)\n  File \"/home/ubuntu/CAAPR/CAAPR/CAAPR_Aperture/CAAPR_Aperture.py\", line 252, in ApertureSize\n    ann_brute_snr = AnnulusSNR([ann_brute_range[i]], pod, pod['cutout'], ann_brute_width, i_trans, j_trans, False)\n  File \"/home/ubuntu/CAAPR/CAAPR/CAAPR_Aperture/CAAPR_Aperture.py\", line 187, in AnnulusSNR\n    sig_annulus = ChrisFuncs.Photom.AnnulusQuickSum(cutout, semimaj, width, pod['opt_axial_ratio'], pod['opt_angle'], pod['centre_i'], pod['centre_j'], i_trans, j_trans)\n  File \"/home/ubuntu/ChrisFuncs/ChrisFuncs/Photom.py\", line 186, in AnnulusQuickSum\n    annulus_where = np.where( (ellipse_check_outer<=1) & (ellipse_check_inner>1) & (np.isnan(array)==False) )\nValueError: operands could not be broadcast together with shapes (16,16) (480,480) \n", 
+   "stage": "aperture"
+  }
+ ]
+}

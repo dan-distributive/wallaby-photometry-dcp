@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+  @file    index.html
+           WALLABY photometry launcher: pick WALLABY galaxies, configure the CAAPR-equivalent photometry, run one
+           galaxy per slice on DCP (Pyodide worktime) from the browser, and compare the fluxes with CAAPR.
+           ?simulate runs a dry run with results built from the proof of concept's own measurements.
+  @author  Dan Desjardins, with Claude
+  @date    2026-12-08
+-->
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>WALLABY photometry on DCP</title>
+<meta name="description" content="Measure ultraviolet-to-infrared photometry of WALLABY galaxies on DCP from your browser, and compare it with CAAPR." />
+<meta property="og:title" content="WALLABY photometry on DCP" />
+<meta property="og:description" content="One galaxy per slice: GALEX, DECaLS and WISE photometry with a CAAPR-equivalent pipeline running in Python in the DCP sandbox." />
+<meta property="og:image" content="https://people.distributive.network/dandesjardins/wallaby-photometry/og.png" />
+<style>
+  :root {
+    --ink: #14202b; --muted: #5b6772; --line: #dde3e8; --paper: #f6f4ef; --card: #ffffff; --accent: #0b7a75;
+    --accent-ink: #075955; --warn: #9a5b00; --warn-bg: #fff6e6; --err: #b3261e; --ok: #1f7a3a;
+    --spectrum: linear-gradient(90deg, #7b4bdc, #3f6fe0 18%, #19a3b8 34%, #3fb24f 48%, #d6c21f 60%, #ee8a1a 74%, #e2442e 88%, #b3122e);
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+  a { color: var(--accent-ink); }
+  header { padding: 34px 20px 18px; max-width: 1180px; margin: 0 auto; }
+  .kicker { font: 600 12px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent-ink); }
+  h1 { font-size: clamp(28px, 4.2vw, 44px); line-height: 1.08; margin: 10px 0 8px; letter-spacing: -.02em; }
+  .lede { max-width: 760px; color: var(--muted); font-size: 16.5px; margin: 0 0 12px; }
+  .rule { height: 4px; border-radius: 2px; background: var(--spectrum); margin: 6px 0 4px; }
+  .rule-labels { display: flex; justify-content: space-between; font: 11px var(--mono); color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; margin-top: 10px; }
+  .pill { display: inline-block; font: 600 11px/1 var(--mono); padding: 4px 7px; border-radius: 4px; background: var(--warn-bg); color: var(--warn); vertical-align: middle; margin-left: 8px; }
+  main { max-width: 1180px; margin: 0 auto; padding: 0 20px 60px; }
+  section.step { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; margin: 18px 0; }
+  .step h2 { display: flex; align-items: center; gap: 12px; margin: 0 0 4px; font-size: 21px; }
+  .num { width: 28px; height: 28px; border-radius: 50%; background: var(--ink); color: #fff; display: inline-flex; align-items: center; justify-content: center; font: 600 14px var(--mono); flex: none; }
+  .sub { color: var(--muted); margin: 0 0 14px; font-size: 14px; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: end; margin-bottom: 12px; }
+  label.f { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
+  input[type=text], input[type=number], input[type=password], select { font: inherit; font-size: 14px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--ink); min-width: 0; }
+  input[type=number] { width: 96px; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .seg button { border: 0; background: #fff; padding: 7px 12px; font: inherit; font-size: 14px; cursor: pointer; color: var(--muted); }
+  .seg button[aria-pressed=true] { background: var(--ink); color: #fff; }
+  .btn { font: 600 14px/1 inherit; font-family: inherit; padding: 10px 16px; border-radius: 8px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; }
+  .btn.secondary { background: #fff; color: var(--accent-ink); }
+  .btn.danger { background: #fff; color: var(--err); border-color: #e3b8b4; }
+  .btn:disabled { opacity: .45; cursor: default; }
+  button.link { background: none; border: 0; color: var(--accent-ink); cursor: pointer; font: inherit; font-size: 13.5px; padding: 0; text-decoration: underline; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; }
+  .gal { border: 1.5px solid var(--line); border-radius: 10px; padding: 10px 12px; cursor: pointer; background: #fff; transition: border-color .12s; }
+  .gal:hover { border-color: #b7c4cc; }
+  .gal.selected { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(11,122,117,.12); }
+  .gal .top { display: flex; align-items: baseline; gap: 8px; }
+  .gal .name { font: 600 14px var(--mono); }
+  .gal .field { color: var(--muted); font-size: 12.5px; }
+  .gal .tick { margin-left: auto; width: 18px; height: 18px; border-radius: 4px; border: 1.5px solid var(--line); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; color: transparent; }
+  .gal.selected .tick { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .strip { display: block; width: 100%; height: auto; margin: 8px 0 4px; border-radius: 4px; image-rendering: auto; }
+  .strip-labels { display: grid; grid-template-columns: repeat(9, 1fr); font: 10px var(--mono); color: var(--muted); text-align: center; }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+  .chip { font: 11.5px var(--mono); padding: 2px 6px; border-radius: 4px; background: #eef2f4; color: #33414c; }
+  .note { font-size: 13px; color: var(--muted); }
+  .warnbox { border: 1px solid #f0d6a4; background: var(--warn-bg); border-radius: 8px; padding: 10px 12px; font-size: 13.5px; color: #5c3b00; margin: 10px 0; }
+  table.live { width: 100%; border-collapse: collapse; font-size: 13px; }
+  table.live th, table.live td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--line); }
+  table.live td.mono, table.live th.mono { font-family: var(--mono); }
+  table.live tr.sel { background: #e9f5f4; }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+  .box { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  .box h3 { margin: 0 0 8px; font-size: 14.5px; }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 7px 0; font-size: 14px; }
+  .help { font-size: 12.5px; color: var(--muted); margin: -3px 0 8px; }
+  .bands { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 4px 10px; font-size: 13.5px; }
+  .bands label { display: flex; gap: 6px; align-items: center; white-space: nowrap; }
+  .swatch { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+  .fixed { font: 12.5px var(--mono); color: var(--muted); }
+  .runrow { display: grid; grid-template-columns: minmax(260px, 1fr) minmax(280px, 1.2fr); gap: 18px; }
+  .cg-row { display: flex; gap: 6px; margin-bottom: 6px; align-items: center; }
+  .cg-row input { flex: 1; }
+  .estimate { font-size: 14px; margin: 4px 0 12px; }
+  .bar { height: 8px; background: #edf0f2; border-radius: 4px; overflow: hidden; margin: 10px 0; }
+  .bar > div { height: 100%; width: 0; background: var(--spectrum); transition: width .3s; }
+  .slicemap { display: flex; flex-wrap: wrap; gap: 3px; margin-bottom: 8px; }
+  .slicemap span { width: 12px; height: 12px; border-radius: 2px; background: #e4e8eb; }
+  .slicemap span.run { background: #9fd3cf; }
+  .slicemap span.done { background: var(--accent); }
+  .slicemap span.bad { background: var(--err); }
+  .log { font: 12px/1.45 var(--mono); background: #10181f; color: #cfe3e1; border-radius: 8px; padding: 10px; height: 170px; overflow: auto; }
+  .log .ok { color: #8fe0a8; } .log .err { color: #ffb4a8; }
+  .plots { display: grid; grid-template-columns: 1.3fr 1fr; gap: 14px; }
+  .plot { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; background: #fff; }
+  .plot h3 { margin: 0 0 6px; font-size: 14px; }
+  svg { display: block; width: 100%; height: auto; }
+  svg text { font-family: var(--mono); font-size: 10.5px; fill: #4a5763; }
+  .tablewrap { overflow-x: auto; margin-top: 12px; }
+  table.res { border-collapse: collapse; font-size: 12.5px; width: 100%; }
+  table.res th, table.res td { padding: 5px 6px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+  table.res th:first-child, table.res td:first-child { text-align: left; font-family: var(--mono); }
+  table.res tbody tr { cursor: pointer; }
+  table.res tbody tr:hover, table.res tbody tr.active { background: #eef6f5; }
+  .detail { display: grid; grid-template-columns: 380px 1fr; gap: 14px; margin-top: 14px; }
+  .viewwrap { position: relative; }
+  canvas.view { width: 100%; max-width: 360px; height: auto; border-radius: 8px; display: block; background: #000; }
+  .kv { font: 12.5px/1.6 var(--mono); color: #33414c; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  footer { max-width: 1180px; margin: 0 auto; padding: 0 20px 40px; font-size: 12.5px; color: var(--muted); }
+  @media (max-width: 820px) {
+    .runrow, .plots, .detail { grid-template-columns: 1fr; }
+    .grid { grid-template-columns: 1fr; }
+    .bands { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">CanDIAPL &middot; WALLABY photometry on DCP</div>
+  <h1>Galaxy photometry, ultraviolet to infrared <span class="pill" id="modePill" hidden>DRY RUN</span></h1>
+  <p class="lede">Measure GALEX, DECaLS and WISE fluxes of WALLABY HI galaxies with a CAAPR-equivalent pipeline, one galaxy per DCP slice, running in Python inside the DCP sandbox on the machines in the compute groups you choose. Results come back to this tab, next to CAAPR's own numbers.</p>
+  <div class="rule" aria-hidden="true"></div>
+  <div class="rule-labels" aria-hidden="true"><span>0.15 &micro;m</span><span>optical</span><span>22 &micro;m</span></div>
+  <div class="links">
+    <a href="../wallaby-photometry/">How it was built</a>
+    <a href="https://github.com/Stargrazer82301/CAAPR">CAAPR (Clark et al. 2018)</a>
+    <a href="https://www.legacysurvey.org/">Legacy Surveys</a>
+    <a href="../candiapl/">CanDIAPL inventory</a>
+  </div>
+</header>
+
+<main>
+  <section class="step" aria-labelledby="h1s">
+    <h2 id="h1s"><span class="num">1</span> Choose galaxies <span class="note" id="catalogueSummary"></span></h2>
+    <p class="sub" id="catalogueNote"></p>
+    <div class="toolbar">
+      <div class="seg" role="group" aria-label="Catalogue">
+        <button type="button" id="modeDemo" aria-pressed="true">20 staged galaxies</button>
+        <button type="button" id="modeLive" aria-pressed="false">Full WALLABY catalogue (live cutouts)</button>
+      </div>
+      <label class="f">Field <select id="fieldFilter"><option value="">all</option></select></label>
+      <label class="f">HI semi-major axis &ge; (&quot;) <input type="number" id="minSize" value="0" min="0" step="5" /></label>
+      <label class="f" id="searchWrap" hidden>Search <input type="text" id="search" placeholder="J1308, NGC 5044..." /></label>
+      <label class="f">Sort <select id="sortBy"><option value="name">name</option><option value="size">HI size</option><option value="ebv">E(B-V)</option></select></label>
+    </div>
+    <div id="liveWarn" class="warnbox" hidden>
+      <b>Live cutouts.</b> In this mode each worker downloads its galaxy's four cutouts (about 1 to 15 MB) from the Legacy Surveys viewer itself. That works only on workers whose owners have added <span class="chip">www.legacysurvey.org</span> to their allowed origins; elsewhere the slice fails with a fetch error. The viewer is a shared public service that rate-limits busy clients (HTTP 429): the work function backs off and retries, but keep live runs small, and ask the Legacy Surveys team before running thousands of galaxies. Gaia star removal is not available here (no star list is staged), and galaxies outside the DECaLS DR10 footprint come back with empty bands. E(B-V) is SFD (1998), computed offline.
+    </div>
+    <div id="grid" class="grid"></div>
+    <div id="liveTable" hidden></div>
+    <div class="toolbar" style="margin-top:12px">
+      <span id="selCount" class="note">0 selected</span>
+      <button type="button" class="link" id="selAll">Select all shown</button>
+      <button type="button" class="link" id="selNone">Clear</button>
+    </div>
+  </section>
+
+  <section class="step" aria-labelledby="h2s">
+    <h2 id="h2s"><span class="num">2</span> Configure the photometry</h2>
+    <p class="sub">Defaults are CAAPR's (Clark et al. 2018, the DustPedia setup), which the proof of concept was checked against.</p>
+    <div class="cols">
+      <div class="box">
+        <h3>Bands</h3>
+        <div class="bands" id="bands"></div>
+        <p class="help" style="margin-top:8px">All selected bands are measured; GALEX and W1/W2 also shape the aperture, as in CAAPR (W3/W4 do not).</p>
+      </div>
+      <div class="box">
+        <h3>Aperture</h3>
+        <div class="row"><span>Expansion factor</span><input type="number" id="expansion" value="1.25" min="1" max="3" step="0.05" /></div>
+        <p class="help">The combined band ellipse is enlarged by this factor.</p>
+        <div class="row"><span>Sky annulus inner</span><input type="number" id="annIn" value="1.25" min="1" max="3" step="0.05" /></div>
+        <div class="row"><span>Sky annulus outer</span><input type="number" id="annOut" value="1.601" min="1.05" max="4" step="0.05" /></div>
+        <p class="help">In units of the aperture's semi-major axis.</p>
+        <div class="row"><span>Minimum semi-major axis (&quot;)</span><input type="number" id="minSemimaj" value="6" min="1" max="60" step="1" /></div>
+      </div>
+      <div class="box">
+        <h3>Sky, stars and noise</h3>
+        <div class="row"><span>Gaia star removal</span><select id="stars"><option value="off">off (as CAAPR without PTS)</option><option value="on">on (Gaia DR3)</option></select></div>
+        <p class="help">Masks stars from the staged Gaia DR3 list and refills them; staged galaxies only.</p>
+        <div class="row"><span>Protect radius (&quot;)</span><input type="number" id="protect" value="30" min="0" max="300" step="5" /></div>
+        <p class="help">Around the galaxy centre only astrometric stars are removed (Gaia also lists bright knots).</p>
+        <div class="row"><span>CAAPR behaviour</span><select id="version"><option value="2020">4adead7 (2020, DustPedia)</option><option value="master">master (drops bands on flat skies)</option></select></div>
+        <div class="row"><span>Random sky apertures</span><span class="fixed">100 (fixed)</span></div>
+        <div class="row"><span>Polynomial sky</span><span class="fixed">5th order, if it helps (fixed)</span></div>
+      </div>
+      <div class="box">
+        <h3>Seeds</h3>
+        <div class="row"><span>Seed</span><select id="seedMode"><option value="galaxy">per galaxy (as the proof of concept)</option><option value="fixed">one seed for all</option></select></div>
+        <div class="row"><span>First seed</span><input type="number" id="seed" value="42" min="0" step="1" disabled /></div>
+        <div class="row"><span>Replicates per galaxy</span><input type="number" id="replicates" value="1" min="1" max="10" step="1" /></div>
+        <p class="help">Replicate k uses seed + k. The random sky apertures depend on the seed, so replicates show the noise estimate's own scatter; fluxes do not change.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="step" aria-labelledby="h3s">
+    <h2 id="h3s"><span class="num">3</span> Run on DCP</h2>
+    <p class="sub">One slice per galaxy and seed, Python 3.13 in the DCP sandbox (Pyodide worktime) with numpy, scipy and astropy from the DCP package manager.</p>
+    <div class="runrow">
+      <div>
+        <label class="f">DCP API key <input type="password" id="apiKey" autocomplete="off" placeholder="owns the job (leave blank for the wallet picker)" /></label>
+        <p class="help" style="margin-top:6px">Kept in this tab only.</p>
+        <div class="f" style="margin-top:8px">Compute groups</div>
+        <div id="cgRows" style="margin-top:4px"></div>
+        <button type="button" class="link" id="addCg">+ another group</button>
+        <p class="help">Leave blank for the global group. Workers must allow <span class="chip">people.distributive.network</span> (staged cutouts)<span id="cgLiveNote"></span>.</p>
+        <label class="f" style="margin-top:8px">Slice payment offer (credits per slice) <input type="number" id="offer" value="1" min="0" step="0.1" /></label>
+      </div>
+      <div>
+        <div class="estimate" id="estimate"></div>
+        <div class="actions">
+          <button type="button" class="btn" id="deployBtn" disabled>Deploy</button>
+          <button type="button" class="btn danger" id="cancelBtn" disabled>Cancel job</button>
+        </div>
+        <div class="bar"><div id="barFill"></div></div>
+        <div class="slicemap" id="sliceMap"></div>
+        <div class="log" id="log" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="step" aria-labelledby="h4s">
+    <h2 id="h4s"><span class="num">4</span> Results</h2>
+    <p class="sub">Fluxes are Galactic-extinction corrected, in mJy; CAAPR's are the same maps measured by CAAPR 4adead7 (run A), corrected with the same E(B-V).</p>
+    <div class="actions" style="margin-bottom:10px">
+      <button type="button" class="btn secondary" id="dlJson" disabled>Download JSON</button>
+      <button type="button" class="btn secondary" id="dlCsv" disabled>Download CSV</button>
+    </div>
+    <div class="plots">
+      <div class="plot"><h3 id="sedTitle">Spectral energy distribution</h3><div id="sed"></div></div>
+      <div class="plot"><h3>Flux ratio to CAAPR, every galaxy and band</h3><div id="ratio"></div></div>
+    </div>
+    <div class="detail">
+      <div class="plot"><h3>Aperture on the g/r/z view</h3><div class="viewwrap"><canvas class="view" id="view" width="360" height="360"></canvas></div>
+        <p class="help" style="margin-top:6px">Solid: this run's aperture and sky annulus. Dashed: CAAPR's aperture. North up, east left.</p></div>
+      <div class="plot"><h3>Run</h3><div class="kv" id="runInfo">Select a row below.</div></div>
+    </div>
+    <div class="tablewrap"><table class="res" id="resTable"></table></div>
+  </section>
+</main>
+<footer>
+  Imaging: Legacy Surveys (DECaLS DR10, unWISE, GALEX). Stars: ESA Gaia DR3. Dust: Schlegel, Finkbeiner and Davis (1998). Method: CAAPR, Clark et al. (2018), MIT. WALLABY HI catalogue: the WALLABY team. Jobs are owned and paid by your own DCP identity.
+</footer>
+
+<!-- dcp-client's loader uses document.write, so it must be a parser-time script tag. Skipped in dry-run mode. -->
+<script>
+  if (!new URLSearchParams(location.search).has('simulate'))
+    document.write('<script src="https://scheduler.distributed.computer/dcp-client/dcp-client.js"><\/script>');
+</script>
+<script src="app.js"></script>
+</body>
+</html>

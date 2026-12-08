@@ -1,0 +1,116 @@
+{
+ "status": "ok", 
+ "seconds": 55.66622877120972, 
+ "seed": 825636150, 
+ "full": {
+  "aperture": [
+   {
+    "band_name": "u'WISE_22'", 
+    "opt_semimaj_arcsec": "0.0", 
+    "opt_axial_ratio": "1.0", 
+    "opt_angle": "0.0"
+   }, 
+   {
+    "band_name": "u'DECaLS_z'", 
+    "opt_semimaj_arcsec": "1.9682770545823751", 
+    "opt_axial_ratio": "1.0130288668578449", 
+    "opt_angle": "2.6187088394425827e-14"
+   }, 
+   {
+    "band_name": "u'WISE_4.6'", 
+    "opt_semimaj_arcsec": "5.542562584220408", 
+    "opt_axial_ratio": "1.0", 
+    "opt_angle": "0.0"
+   }, 
+   {
+    "band_name": "u'GALEX_FUV'", 
+    "opt_semimaj_arcsec": "5.3877356042584", 
+    "opt_axial_ratio": "1.0131918904950357", 
+    "opt_angle": "2.6187088394425827e-14"
+   }, 
+   {
+    "band_name": "u'DECaLS_r'", 
+    "opt_semimaj_arcsec": "1.8863401868630914", 
+    "opt_axial_ratio": "1.0131783995093444", 
+    "opt_angle": "2.6187088394425827e-14"
+   }, 
+   {
+    "band_name": "u'GALEX_NUV'", 
+    "opt_semimaj_arcsec": "14.892603444964765", 
+    "opt_axial_ratio": "1.0820714015422606", 
+    "opt_angle": "71.78448948543294"
+   }, 
+   {
+    "band_name": "u'WISE_12'", 
+    "opt_semimaj_arcsec": "0.0", 
+    "opt_axial_ratio": "1.0", 
+    "opt_angle": "0.0"
+   }, 
+   {
+    "band_name": "u'DECaLS_g'", 
+    "opt_semimaj_arcsec": "1.9032975419135054", 
+    "opt_axial_ratio": "1.0131458559133464", 
+    "opt_angle": "2.6187088394425827e-14"
+   }
+  ], 
+  "combined": [
+   "18.615754306205957", 
+   "1.0820724192404656", 
+   "71.81875843181541"
+  ], 
+  "photom": [
+   {
+    "band_name": "u'WISE_3.4'", 
+    "ap_sum": "1693.0849466839481", 
+    "ap_error": "354.7957978497485"
+   }, 
+   {
+    "band_name": "u'WISE_22'", 
+    "ap_sum": "-6289.820877075195", 
+    "ap_error": "139257.3566987595"
+   }, 
+   {
+    "band_name": "u'DECaLS_z'", 
+    "ap_sum": "274.06243462461", 
+    "ap_error": "23.63135758899286"
+   }, 
+   {
+    "band_name": "u'WISE_4.6'", 
+    "ap_sum": "1504.0131930384975", 
+    "ap_error": "455.57991648854966"
+   }, 
+   {
+    "band_name": "u'GALEX_FUV'", 
+    "ap_sum": "0.2512695692721536", 
+    "ap_error": "0.015894632655527798"
+   }, 
+   {
+    "band_name": "u'DECaLS_r'", 
+    "ap_sum": "192.64108796304026", 
+    "ap_error": "6.415158022028918"
+   }, 
+   {
+    "band_name": "u'GALEX_NUV'", 
+    "ap_sum": "1.1751883953420474", 
+    "ap_error": "0.06680821140542911"
+   }, 
+   {
+    "band_name": "u'WISE_12'", 
+    "ap_sum": "7379.344635605812", 
+    "ap_error": "9716.818904607497"
+   }, 
+   {
+    "band_name": "u'DECaLS_g'", 
+    "ap_sum": "112.11463860433776", 
+    "ap_error": "5.528864048090521"
+   }
+  ]
+ }, 
+ "exceptions": [
+  {
+   "band": "WISE_3.4", 
+   "traceback": "Traceback (most recent call last):\n  File \"tools_caapr_seeded.py\", line 31, in g\n    out = fn(source_dict, band_dict, kwargs_dict)\n  File \"/home/ubuntu/CAAPR/CAAPR/CAAPR_Aperture/CAAPR_Aperture.py\", line 72, in SubpipelineAperture\n    pod = ApertureShape(pod)\n  File \"/home/ubuntu/CAAPR/CAAPR/CAAPR_Aperture/CAAPR_Aperture.py\", line 162, in ApertureShape\n    if verbose: print '['+pod['id']+'] Ellipse angle: '+str(ChrisFuncs.FromGitHub.randlet.ToPrecision(opt_angle,4))+' degrees; Ellipse axial ratio: '+str(ChrisFuncs.FromGitHub.randlet.ToPrecision(opt_axial_ratio,4))+'.'\n  File \"/home/ubuntu/ChrisFuncs/ChrisFuncs/FromGitHub/randlet.py\", line 5, in ToPrecision\n    return to_precision(x,p)\n  File \"/home/ubuntu/ChrisFuncs/ChrisFuncs/FromGitHub/randlet.py\", line 26, in to_precision\n    e = int(math.log10(x))\nValueError: cannot convert float NaN to integer\n", 
+   "stage": "aperture"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+data/
+ext/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+pyodide-test/out-*.json
+pyodide-test/time*.err
+pyodide-test/package-lock.json
+.DS_Store
+app/build/

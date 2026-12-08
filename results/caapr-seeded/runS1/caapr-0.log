@@ -1,0 +1,1386 @@
+/home/ubuntu/mm/envs/caapr/lib/python2.7/site-packages/matplotlib/cbook/deprecation.py:107: MatplotlibDeprecationWarning: The mpl_toolkits.axes_grid module was deprecated in version 2.1. Use mpl_toolkits.axes_grid1 and mpl_toolkits.axisartist provies the same functionality instead.
+  warnings.warn(message, mplDeprecation, stacklevel=1)
+08/12/2026 07:20:33.856   Welcome to PTS
+08/12/2026 07:20:34.274 ! RuntimeWarning: invalid value encountered in greater [file:/home/ubuntu/CAAPR/CAAPR/CAAPR_Pipeline/CAAPR_Pipeline.py, line:396]
+08/12/2026 07:20:34.277 ! AstropyUserWarning: Model is linear in parameters; consider using linear fitting methods. [file:/home/ubuntu/mm/envs/caapr/lib/python2.7/site-packages/astropy/modeling/fitting.py, line:1243]
+08/12/2026 07:20:35.826 ! RuntimeWarning: invalid value encountered in greater_equal [file:/home/ubuntu/ChrisFuncs/ChrisFuncs/Photom.py, line:576]
+08/12/2026 07:20:36.058 ! RuntimeWarning: Mean of empty slice [file:/home/ubuntu/ChrisFuncs/ChrisFuncs/ChrisFuncs.py, line:270]
+08/12/2026 07:20:36.752 ! RuntimeWarning: invalid value encountered in less [file:/home/ubuntu/CAAPR/CAAPR/CAAPR_Pipeline/CAAPR_Pipeline.py, line:429]
+08/12/2026 07:20:36.934 ! RuntimeWarning: invalid value encountered in less [file:/home/ubuntu/CAAPR/CAAPR/CAAPR_Pipeline/CAAPR_Pipeline.py, line:435]
+[CAAPR] Warning: Output directory already exists; some files may be overridden
+[CAAPR] 1 target objects to be processed.
+[J103250-301601] Processing target J103250-301601.
+[J103250-301601_WISE_3.4] Reading in FITS data.
+[J103250-301601_WISE_3.4] Determining properties of map.
+[J103250-301601_WISE_3.4] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J103250-301601_WISE_3.4] Making preliminary per-pixel noise measurement.
+[J103250-301601_WISE_3.4] Finding contiguous significant pixels around target.
+[J103250-301601_WISE_3.4] Fitting ellipse to perimeter of contiguous significant pixels.
+[J103250-301601_WISE_3.4] Ellipse angle: 74.66 degrees; Ellipse axial ratio: 1.132.
+[J103250-301601_WISE_3.4] Determining if (and how) background is significnatly variable.
+[J103250-301601_WISE_3.4] Background is significnatly variable; removing polynomial background fit.
+[J103250-301601_WISE_3.4] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J103250-301601_WISE_3.4] Making preliminary per-pixel noise measurement.
+[J103250-301601_WISE_3.4] Finding contiguous significant pixels around target.
+[J103250-301601_WISE_3.4] Fitting ellipse to perimeter of contiguous significant pixels.
+[J103250-301601_WISE_3.4] Ellipse angle: 74.02 degrees; Ellipse axial ratio: 1.195.
+[J103250-301601_WISE_3.4] Commencing determination of appropriate size for source aperture.
+[J103250-301601_WISE_3.4] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J103250-301601_WISE_3.4] No NaN pixels within coverage area; convolving using quick method.
+[J103250-301601_WISE_3.4] Constructing arrays of transposed radial coordinates.
+[J103250-301601_WISE_3.4] Finding size of target source with coarse analysis.
+[J103250-301601_WISE_3.4] Course analysis finds that radial SNR=2 between semi-major axes of 36.76 and 49.01 arcseconds.
+[J103250-301601_WISE_3.4] Refining size of target source with more precise analysis.
+[J103250-301601_WISE_3.4] Precision analysis finds that radial SNR=2 at semi-major axis of 40.99 arcseconds.
+[J103250-301601_WISE_22] Reading in FITS data.
+[J103250-301601_WISE_22] Determining properties of map.
+[J103250-301601_WISE_22] No aperture fitting required from this source in this band.
+[J103250-301601_DECaLS_z] Reading in FITS data.
+[J103250-301601_DECaLS_z] Determining properties of map.
+[J103250-301601_DECaLS_z] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J103250-301601_DECaLS_z] Making preliminary per-pixel noise measurement.
+[J103250-301601_DECaLS_z] Finding contiguous significant pixels around target.
+[J103250-301601_DECaLS_z] Fitting ellipse to perimeter of contiguous significant pixels.
+[J103250-301601_DECaLS_z] Ellipse angle: -1.455 degrees; Ellipse axial ratio: 1.170.
+[J103250-301601_DECaLS_z] Determining if (and how) background is significnatly variable.
+[J103250-301601_DECaLS_z] Background is not significnatly variable; leaving image unaltered.
+[J103250-301601_DECaLS_z] Commencing determination of appropriate size for source aperture.
+[J103250-301601_DECaLS_z] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J103250-301601_DECaLS_z] NaN pixels within coverage area; convolving using slower NaN-compatible method.
+[J103250-301601_DECaLS_z] Constructing arrays of transposed radial coordinates.
+[J103250-301601_DECaLS_z] Finding size of target source with coarse analysis.
+[J103250-301601_DECaLS_z] Course analysis finds that radial SNR=2 between semi-major axes of 41.24 and 43.30 arcseconds.
+[J103250-301601_DECaLS_z] Refining size of target source with more precise analysis.
+[J103250-301601_DECaLS_z] Precision analysis finds that radial SNR=2 at semi-major axis of 43.28 arcseconds.
+[J103250-301601_WISE_4.6] Reading in FITS data.
+[J103250-301601_WISE_4.6] Determining properties of map.
+[J103250-301601_WISE_4.6] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J103250-301601_WISE_4.6] Making preliminary per-pix08/12/2026 07:20:42.129 ! RuntimeWarning: divide by zero encountered in true_divide [file:/home/ubuntu/mm/envs/caapr/lib/python2.7/site-packages/astropy/convolution/convolve.py, line:725]
+el noise measurement.
+[J103250-301601_WISE_4.6] Finding contiguous significant pixels around target.
+[J103250-301601_WISE_4.6] Fitting ellipse to perimeter of contiguous significant pixels.
+[J103250-301601_WISE_4.6] Ellipse angle: 78.90 degrees; Ellipse axial ratio: 1.084.
+[J103250-301601_WISE_4.6] Determining if (and how) background is significnatly variable.
+[J103250-301601_WISE_4.6] Background is not significnatly variable; leaving image unaltered.
+[J103250-301601_WISE_4.6] Commencing determination of appropriate size for source aperture.
+[J103250-301601_WISE_4.6] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J103250-301601_WISE_4.6] No NaN pixels within coverage area; convolving using quick method.
+[J103250-301601_WISE_4.6] Constructing arrays of transposed radial coordinates.
+[J103250-301601_WISE_4.6] Finding size of target source with coarse analysis.
+[J103250-301601_WISE_4.6] Course analysis finds that radial SNR=2 between semi-major axes of 34.62 and 44.06 arcseconds.
+[J103250-301601_WISE_4.6] Refining size of target source with more precise analysis.
+[J103250-301601_WISE_4.6] Precision analysis finds that radial SNR=2 at semi-major axis of 35.03 arcseconds.
+[J103250-301601_GALEX_FUV] Reading in FITS data.
+[J103250-301601_GALEX_FUV] Determining properties of map.
+[J103250-301601_GALEX_FUV] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J103250-301601_GALEX_FUV] Making preliminary per-pixel noise measurement.
+[J103250-301601_GALEX_FUV] Finding contiguous significant pixels around target.
+[J103250-301601_GALEX_FUV] Fitting ellipse to perimeter of contiguous significant pixels.
+[J103250-301601_GALEX_FUV] Ellipse angle: 2.619e-14 degrees; Ellipse axial ratio: 1.011.
+[J103250-301601_GALEX_FUV] Determining if (and how) background is significnatly variable.
+[J103250-301601_GALEX_FUV] Background is not significnatly variable; leaving image unaltered.
+[J103250-301601_GALEX_FUV] Commencing determination of appropriate size for source aperture.
+[J103250-301601_GALEX_FUV] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J103250-301601_GALEX_FUV] No NaN pixels within coverage area; convolving using quick method.
+[J103250-301601_GALEX_FUV] Constructing arrays of transposed radial coordinates.
+[J103250-301601_GALEX_FUV] Finding size of target source with coarse analysis.
+[J103250-301601_GALEX_FUV] Course analysis finds that radial SNR=2 between semi-major axes of 5.751 and 6.039 arcseconds.
+[J103250-301601_GALEX_FUV] Refining size of target source with more precise analysis.
+[J103250-301601_GALEX_FUV] Precision analysis finds that radial SNR=2 at semi-major axis of 6.026 arcseconds.
+[J103250-301601_DECaLS_r] Reading in FITS data.
+[J103250-301601_DECaLS_r] Determining properties of map.
+[J103250-301601_DECaLS_r] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J103250-301601_DECaLS_r] Making preliminary per-pixel noise measurement.
+[J103250-301601_DECaLS_r] Finding contiguous significant pixels around target.
+[J103250-301601_DECaLS_r] Fitting ellipse to perimeter of contiguous significant pixels.
+[J103250-301601_DECaLS_r] Ellipse angle: 80.01 degrees; Ellipse axial ratio: 1.190.
+[J103250-301601_DECaLS_r] Determining if (and how) background is significnatly variable.
+[J103250-301601_DECaLS_r] Background is not significnatly variable; leaving image unaltered.
+[J103250-301601_DECaLS_r] Commencing determination of appropriate size for source aperture.
+[J103250-301601_DECaLS_r] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J103250-301601_DECaLS_r] NaN pixels within coverage area; convolving using slower NaN-compatible method.
+[J103250-301601_DECaLS_r] Constructing arrays of transposed radial coordinates.
+[J103250-301601_DECaLS_r] Finding size of target source with coarse analysis.
+[J103250-301601_DECaLS_r] Course analysis finds that radial SNR=2 between semi-major axes of 44.53 and 54.81 arcseconds.
+[J103250-301601_DECaLS_r] Refining size of ta08/12/2026 07:20:45.738 ! RuntimeWarning: divide by zero encountered in divide [file:/home/ubuntu/ChrisFuncs/ChrisFuncs/Photom.py, line:259]
+08/12/2026 07:20:45.936 ! VisibleDeprecationWarning: Reading unicode strings without specifying the encoding argument is deprecated. Set the encoding, use None for the system default. [file:/home/ubuntu/CAAPR/CAAPR/CAAPR_Photom/CAAPR_Photom.py, line:178]
+rget source with more precise analysis.
+[J103250-301601_DECaLS_r] Precision analysis finds that radial SNR=2 at semi-major axis of 50.40 arcseconds.
+[J103250-301601_GALEX_NUV] Reading in FITS data.
+[J103250-301601_GALEX_NUV] Determining properties of map.
+[J103250-301601_GALEX_NUV] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J103250-301601_GALEX_NUV] Making preliminary per-pixel noise measurement.
+[J103250-301601_GALEX_NUV] Finding contiguous significant pixels around target.
+[J103250-301601_GALEX_NUV] Fitting ellipse to perimeter of contiguous significant pixels.
+[J103250-301601_GALEX_NUV] Ellipse angle: 129.7 degrees; Ellipse axial ratio: 1.000.
+[J103250-301601_GALEX_NUV] Determining if (and how) background is significnatly variable.
+[J103250-301601_GALEX_NUV] Background is not significnatly variable; leaving image unaltered.
+[J103250-301601_GALEX_NUV] Commencing determination of appropriate size for source aperture.
+[J103250-301601_GALEX_NUV] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J103250-301601_GALEX_NUV] No NaN pixels within coverage area; convolving using quick method.
+[J103250-301601_GALEX_NUV] Constructing arrays of transposed radial coordinates.
+[J103250-301601_GALEX_NUV] Finding size of target source with coarse analysis.
+[J103250-301601_GALEX_NUV] Course analysis finds that radial SNR=2 between semi-major axes of 10.16 and 10.67 arcseconds.
+[J103250-301601_GALEX_NUV] Refining size of target source with more precise analysis.
+[J103250-301601_GALEX_NUV] Precision analysis finds that radial SNR=2 at semi-major axis of 10.65 arcseconds.
+[J103250-301601_WISE_12] Reading in FITS data.
+[J103250-301601_WISE_12] Determining properties of map.
+[J103250-301601_WISE_12] No aperture fitting required from this source in this band.
+[J103250-301601_DECaLS_g] Reading in FITS data.
+[J103250-301601_DECaLS_g] Determining properties of map.
+[J103250-301601_DECaLS_g] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J103250-301601_DECaLS_g] Making preliminary per-pixel noise measurement.
+[J103250-301601_DECaLS_g] Finding contiguous significant pixels around target.
+[J103250-301601_DECaLS_g] Fitting ellipse to perimeter of contiguous significant pixels.
+[J103250-301601_DECaLS_g] Ellipse angle: 71.48 degrees; Ellipse axial ratio: 1.098.
+[J103250-301601_DECaLS_g] Determining if (and how) background is significnatly variable.
+[J103250-301601_DECaLS_g] Background is not significnatly variable; leaving image unaltered.
+[J103250-301601_DECaLS_g] Commencing determination of appropriate size for source aperture.
+[J103250-301601_DECaLS_g] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J103250-301601_DECaLS_g] NaN pixels within coverage area; convolving using slower NaN-compatible method.
+[J103250-301601_DECaLS_g] Constructing arrays of transposed radial coordinates.
+[J103250-301601_DECaLS_g] Finding size of target source with coarse analysis.
+[J103250-301601_DECaLS_g] Course analysis finds that radial SNR=2 between semi-major axes of 43.78 and 52.54 arcseconds.
+[J103250-301601_DECaLS_g] Refining size of target source with more precise analysis.
+[J103250-301601_DECaLS_g] Precision analysis finds that radial SNR=2 at semi-major axis of 48.86 arcseconds.
+[J103250-301601] Combining individual apertures from all bands to generate final aperture.
+[J103250-301601] Final ellipse semi-major axis: 62.99 arcsec; final ellipse angle: 76.02  degrees; final ellipse axial ratio: 1.130.
+[J103250-301601] Writing apertures to file.
+[J103250-301601] Time taken performing aperture fitting: 11.77 seconds.
+[J103250-301601_WISE_3.4] Reading in FITS data.
+[J103250-301601_WISE_3.4] Determining properties of map.
+[J103250-301601_WISE_3.4] Determining if (and how) background is significnatly variable.
+[J103250-301601_WISE_3.4] Background is significnatly variable; removing polynomial background fit.
+[J103250-301601_WISE_3.4] Performing aperture photometry.
+[J103250-301601_WISE_3.4] Source flux is 8.321e+4 (in map units).
+[J103250-301601_WISE_3.4] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J103250-301601_WISE_3.4] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 16 could be placed); switching to aperture extrapolation.
+[J103250-301601_WISE_3.4] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J103250-301601_WISE_3.4] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_WISE_3.4] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J103250-301601_WISE_3.4] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_WISE_3.4] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J103250-301601_WISE_3.4] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_WISE_3.4] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J103250-301601_WISE_3.4] Aperture noise from current random apertures is 829.2 (in map units).
+[J103250-301601_WISE_3.4] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J103250-301601_WISE_3.4] Aperture noise from current random apertures is 543.6 (in map units).
+[J103250-301601_WISE_3.4] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J103250-301601_WISE_3.4] Aperture noise from current random apertures is 305.7 (in map units).
+[J103250-301601_WISE_3.4] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J103250-301601_WISE_3.4] Aperture noise from current random apertures is 223.8 (in map units).
+[J103250-301601_WISE_3.4] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J103250-301601_WISE_3.4] Aperture noise from current random apertures is 195.9 (in map units).
+[J103250-301601_WISE_3.4] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J103250-301601_WISE_3.4] Aperture noise from current random apertures is 149.0 (in map units).
+[J103250-301601_WISE_3.4] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J103250-301601_WISE_3.4] Aperture noise from current random apertures is 115.1 (in map units).
+[J103250-301601_WISE_3.4] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J103250-301601_WISE_3.4] Aperture noise from current random apertures is 52.12 (in map units).
+[J103250-301601_WISE_3.4] Finding aperture noise for mini-apertures of radius 2.4883 pixels.
+[J103250-301601_WISE_3.4] Aperture noise from current random apertures is 46.49 (in map units).
+[J103250-301601_WISE_3.4] Finding aperture noise for mini-apertures of radius 2.0736 pixels.
+[J103250-301601_WISE_3.4] Aperture noise from current random apertures is 24.50 (in map units).
+[J103250-301601_WISE_3.4] Final aperture noise is 3201 (in map units).
+[J103250-301601_WISE_3.4] Calibration uncertainty is 2413 (in map units).
+[J103250-301601_WISE_3.4] Final source flux and uncertainty is 8.321e+4 +/- 4009 (in map units).
+[J103250-301601_WISE_22] Reading in FITS data.
+[J103250-301601_WISE_22] Determining properties of map.
+[J103250-301601_WISE_22] Determining if (and how) background is significnatly variable.
+[J103250-301601_WISE_22] Background is not significnatly variable; leaving image unaltered.
+[J103250-301601_WISE_22] Performing aperture photometry.
+[J103250-301601_WISE_22] Source flux is 1.893e+6 (in map units).
+[J103250-301601_WISE_22] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J103250-301601_WISE_22] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 14 could be placed); switching to aperture extrapolation.
+[J103250-301601_WISE_22] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J103250-301601_WISE_22] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_WISE_22] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J103250-301601_WISE_22] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_WISE_22] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J103250-301601_WISE_22] Aperture noise from current random apertures is 2.618e+5 (in map units).
+[J103250-301601_WISE_22] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J103250-301601_WISE_22] Aperture noise from current random apertures is 2.352e+5 (in map units).
+[J103250-301601_WISE_22] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J103250-301601_WISE_22] Aperture noise from current random apertures is 1.617e+5 (in map units).
+[J103250-301601_WISE_22] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J103250-301601_WISE_22] Aperture noise from current random apertures is 1.445e+5 (in map units).
+[J103250-301601_WISE_22] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J103250-301601_WISE_22] Aperture noise from current random apertures is 1.144e+5 (in map units).
+[J103250-301601_WISE_22] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J103250-301601_WISE_22] Aperture noise from current random apertures is 9.125e+4 (in map units).
+[J103250-301601_WISE_22] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J103250-301601_WISE_22] Aperture noise from current random apertures is 7.830e+4 (in map units).
+[J103250-301601_WISE_22] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J103250-301601_WISE_22] Aperture noise from current random apertures is 6.068e+4 (in map units).
+[J103250-301601_WISE_22] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J103250-301601_WISE_22] Aperture noise from current random apertures is 4.881e+4 (in map units).
+[J103250-301601_WISE_22] Finding aperture noise for mini-apertures of radius 2.4883 pixels.
+[J103250-301601_WISE_22] Aperture noise from current random apertures is 3.598e+4 (in map units).
+[J103250-301601_WISE_22] Final aperture noise is 5.010e+5 (in map units).
+[J103250-301601_WISE_22] Calibration uncertainty is 1.060e+5 (in map units).
+[J103250-301601_WISE_22] Final source flux and uncertainty is 1.893e+6 +/- 5.121e+5 (in map units).
+[J103250-301601_DECaLS_z] Reading in FITS data.
+[J103250-301601_DECaLS_z] Determining properties of map.
+[J103250-301601_DECaLS_z] Determining if (and how) background is significnatly variable.
+[J103250-301601_DECaLS_z] Background is not significnatly variable; leaving image unaltered.
+[J103250-301601_DECaLS_z] Performing aperture photometry.
+[J103250-301601_DECaLS_z] Source flux is 8996 (in map units).
+[J103250-301601_DECaLS_z] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J103250-301601_DECaLS_z] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 13 could be placed); switching to aperture extrapolation.
+[J103250-301601_DECaLS_z] Finding aperture noise for mini-apertures of radius 95.396 pixels.
+[J103250-301601_DECaLS_z] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_DECaLS_z] Finding aperture noise for mini-apertures of radius 79.496 pixels.
+[J103250-301601_DECaLS_z] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_DECaLS_z] Finding aperture noise for mini-apertures of radius 66.247 pixels.
+[J103250-301601_DECaLS_z] Aperture noise from current random apertures is 310.5 (in map units).
+[J103250-301601_DECaLS_z] Finding aperture noise for mini-apertures of radius 55.206 pixels.
+[J103250-301601_DECaLS_z] Aperture noise from current random apertures is 233.9 (in map units).
+[J103250-301601_DECaLS_z] Finding aperture noise for mini-apertures of radius 46.005 pixels.
+[J103250-301601_DECaLS_z] Aperture noise from current random apertures is 78.25 (in map units).
+[J103250-301601_DECaLS_z] Finding aperture noise for mini-apertures of radius 38.337 pixels.
+[J103250-301601_DECaLS_z] Aperture noise from current random apertures is 38.81 (in map units).
+[J103250-301601_DECaLS_z] Finding aperture noise for mini-apertures of radius 31.947 pixels.
+[J103250-301601_DECaLS_z] Aperture noise from current random apertures is 31.21 (in map units).
+[J103250-301601_DECaLS_z] Finding aperture noise for mini-apertures of radius 26.623 pixels.
+[J103250-301601_DECaLS_z] Aperture noise from current random apertures is 11.24 (in map units).
+[J103250-301601_DECaLS_z] Finding aperture noise for mini-apertures of radius 22.186 pixels.
+[J103250-301601_DECaLS_z] Aperture noise from current random apertures is 7.794 (in map units).
+[J103250-301601_DECaLS_z] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J103250-301601_DECaLS_z] Aperture noise from current random apertures is 7.505 (in map units).
+[J103250-301601_DECaLS_z] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J103250-301601_DECaLS_z] Aperture noise from current random apertures is 3.804 (in map units).
+[J103250-301601_DECaLS_z] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J103250-301601_DECaLS_z] Aperture noise from current random apertures is 2.753 (in map units).
+[J103250-301601_DECaLS_z] Final aperture noise is 1871 (in map units).
+[J103250-301601_DECaLS_z] Calibration uncertainty is 89.96 (in map units).
+[J103250-301601_DECaLS_z] Final source flux and uncertainty is 8996 +/- 1873 (in map units).
+[J103250-301601_WISE_4.6] Reading in FITS data.
+[J103250-301601_WISE_4.6] Determining properties of map.
+[J103250-301601_WISE_4.6] Determining if (and how) background is significnatly variable.
+[J103250-301601_WISE_4.6] Background is not significnatly variable; leaving image unaltered.
+[J103250-301601_WISE_4.6] Performing aperture photometry.
+[J103250-301601_WISE_4.6] Source flux is 7.922e+4 (in map units).
+[J103250-301601_WISE_4.6] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J103250-301601_WISE_4.6] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 13 could be placed); switching to aperture extrapolation.
+[J103250-301601_WISE_4.6] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J103250-301601_WISE_4.6] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_WISE_4.6] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J103250-301601_WISE_4.6] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_WISE_4.6] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J103250-301601_WISE_4.6] Aperture noise from current random apertures is 1781 (in map units).
+[J103250-301601_WISE_4.6] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J103250-301601_WISE_4.6] Aperture noise from current random apertures is 1260 (in map units).
+[J103250-301601_WISE_4.6] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J103250-301601_WISE_4.6] Aperture noise from current random apertures is 800.4 (in map units).
+[J103250-301601_WISE_4.6] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J103250-301601_WISE_4.6] Aperture noise from current random apertures is 501.4 (in map units).
+[J103250-301601_WISE_4.6] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J103250-301601_WISE_4.6] Aperture noise from current random apertures is 397.7 (in map units).
+[J103250-301601_WISE_4.6] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J103250-301601_WISE_4.6] Aperture noise from current random apertures is 258.7 (in map units).
+[J103250-301601_WISE_4.6] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J103250-301601_WISE_4.6] Aperture noise from current random apertures is 188.8 (in map units).
+[J103250-301601_WISE_4.6] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J103250-301601_WISE_4.6] Aperture noise from current random apertures is 128.9 (in map units).
+[J103250-301601_WISE_4.6] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J103250-301601_WISE_4.6] Aperture noise from current random apertures is 86.10 (in map units).
+[J103250-301601_WISE_4.6] Finding aperture noise for mini-apertures of radius 2.4883 pixels.
+[J103250-301601_WISE_4.6] Aperture noise from current random apertures is 68.44 (in map units).
+[J103250-301601_WISE_4.6] Final aperture noise is 5209 (in map units).
+[J103250-301601_WISE_4.6] Calibration uncertainty is 2693 (in map units).
+[J103250-301601_WISE_4.6] Final source flux and uncertainty is 7.922e+4 +/- 5864 (in map units).
+[J103250-301601_GALEX_FUV] Reading in FITS data.
+[J103250-301601_GALEX_FUV] Determining properties of map.
+[J103250-301601_GALEX_FUV] Determining if (and how) background is significnatly variable.
+[J103250-301601_GALEX_FUV] Background is not significnatly variable; leaving image unaltered.
+[J103250-301601_GALEX_FUV] Performing aperture photometry.
+[J103250-301601_GALEX_FUV] Source flux is 7.333 (in map units).
+[J103250-301601_GALEX_FUV] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J103250-301601_GALEX_FUV] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 15 could be placed); switching to aperture extrapolation.
+[J103250-301601_GALEX_FUV] Finding aperture noise for mini-apertures of radius 38.337 pixels.
+[J103250-301601_GALEX_FUV] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_GALEX_FUV] Finding aperture noise for mini-apertures of radius 31.947 pixels.
+[J103250-301601_GALEX_FUV] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_GALEX_FUV] Finding aperture noise for mini-apertures of radius 26.623 pixels.
+[J103250-301601_GALEX_FUV] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_GALEX_FUV] Finding aperture noise for mini-apertures of radius 22.186 pixels.
+[J103250-301601_GALEX_FUV] Aperture noise from current random apertures is 0.1067 (in map units).
+[J103250-301601_GALEX_FUV] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J103250-301601_GALEX_FUV] Aperture noise from current random apertures is 0.09847 (in map units).
+[J103250-301601_GALEX_FUV] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J103250-301601_GALEX_FUV] Aperture noise from current random apertures is 0.08737 (in map units).
+[J103250-301601_GALEX_FUV] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J103250-301601_GALEX_FUV] Aperture noise from current random apertures is 0.06645 (in map units).
+[J103250-301601_GALEX_FUV] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J103250-301601_GALEX_FUV] Aperture noise from current random apertures is 0.05564 (in map units).
+[J103250-301601_GALEX_FUV] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J103250-301601_GALEX_FUV] Aperture noise from current random apertures is 0.04674 (in map units).
+[J103250-301601_GALEX_FUV] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J103250-301601_GALEX_FUV] Aperture noise from current random apertures is 0.03935 (in map units).
+[J103250-301601_GALEX_FUV] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J103250-301601_GALEX_FUV] Aperture noise from current random apertures is 0.03414 (in map units).
+[J103250-301601_GALEX_FUV] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J103250-301601_GALEX_FUV] Aperture noise from current random apertures is 0.02900 (in map units).
+[J103250-301601_GALEX_FUV] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J103250-301601_GALEX_FUV] Aperture noise from current random apertures is 0.02420 (in map units).
+[J103250-301601_GALEX_FUV] Final aperture noise is 0.1910 (in map units).
+[J103250-301601_GALEX_FUV] Calibration uncertainty is 0.3300 (in map units).
+[J103250-301601_GALEX_FUV] Final source flux and uncertainty is 7.333 +/- 0.3813 (in map units).
+[J103250-301601_DECaLS_r] Reading in FITS data.
+[J103250-301601_DECaLS_r] Determining properties of map.
+[J103250-301601_DECaLS_r] Determining if (and how) background is significnatly variable.
+[J103250-301601_DECaLS_r] Background is not significnatly variable; leaving image unaltered.
+[J103250-301601_DECaLS_r] Performing aperture photometry.
+[J103250-301601_DECaLS_r] Source flux is 7306 (in map units).
+[J103250-301601_DECaLS_r] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J103250-301601_DECaLS_r] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 14 could be placed); switching to aperture extrapolation.
+[J103250-301601_DECaLS_r] Finding aperture noise for mini-apertures of radius 95.396 pixels.
+[J103250-301601_DECaLS_r] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_DECaLS_r] Finding aperture noise for mini-apertures of radius 79.496 pixels.
+[J103250-301601_DECaLS_r] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_DECaLS_r] Finding aperture noise for mini-apertures of radius 66.247 pixels.
+[J103250-301601_DECaLS_r] Aperture noise from current random apertures is 101.0 (in map units).
+[J103250-301601_DECaLS_r] Finding aperture noise for mini-apertures of radius 55.206 pixels.
+[J103250-301601_DECaLS_r] Aperture noise from current random apertures is 59.44 (in map units).
+[J103250-301601_DECaLS_r] Finding aperture noise for mini-apertures of radius 46.005 pixels.
+[J103250-301601_DECaLS_r] Aperture noise from current random apertures is 60.40 (in map units).
+[J103250-301601_DECaLS_r] Finding aperture noise for mini-apertures of radius 38.337 pixels.
+[J103250-301601_DECaLS_r] Aperture noise from current random apertures is 20.04 (in map units).
+[J103250-301601_DECaLS_r] Finding aperture noise for mini-apertures of radius 31.947 pixels.
+[J103250-301601_DECaLS_r] Aperture noise from current random apertures is 5.611 (in map units).
+[J103250-301601_DECaLS_r] Finding aperture noise for mini-apertures of radius 26.623 pixels.
+[J103250-301601_DECaLS_r] Aperture noise from current random apertures is 4.904 (in map units).
+[J103250-301601_DECaLS_r] Finding aperture noise for mini-apertures of radius 22.186 pixels.
+[J103250-301601_DECaLS_r] Aperture noise from current random apertures is 3.795 (in map units).
+[J103250-301601_DECaLS_r] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J103250-301601_DECaLS_r] Aperture noise from current random apertures is 1.425 (in map units).
+[J103250-301601_DECaLS_r] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J103250-301601_DECaLS_r] Aperture noise from current random apertures is 1.304 (in map units).
+[J103250-301601_DECaLS_r] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J103250-301601_DECaLS_r] Aperture noise from current random apertures is 0.8707 (in map units).
+[J103250-301601_DECaLS_r] Final aperture noise is 635.5 (in map units).
+[J103250-301601_DECaLS_r] Calibration uncertainty is 73.06 (in map units).
+[J103250-301601_DECaLS_r] Final source flux and uncertainty is 7306 +/- 639.7 (in map units).
+[J103250-301601_GALEX_NUV] Reading in FITS data.
+[J103250-301601_GALEX_NUV] Determining properties of map.
+[J103250-301601_GALEX_NUV] Determining if (and how) background is significnatly variable.
+[J103250-301601_GALEX_NUV] Background is not significnatly variable; leaving image unaltered.
+[J103250-301601_GALEX_NUV] Performing aperture photometry.
+[J103250-301601_GALEX_NUV] Source flux is 44.49 (in map units).
+[J103250-301601_GALEX_NUV] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J103250-301601_GALEX_NUV] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 14 could be placed); switching to aperture extrapolation.
+[J103250-301601_GALEX_NUV] Finding aperture noise for mini-apertures of radius 38.337 pixels.
+[J103250-301601_GALEX_NUV] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_GALEX_NUV] Finding aperture noise for mini-apertures of radius 31.947 pixels.
+[J103250-301601_GALEX_NUV] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_GALEX_NUV] Finding aperture noise for mini-apertures of radius 26.623 pixels.
+[J103250-301601_GALEX_NUV] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_GALEX_NUV] Finding aperture noise for mini-apertures of radius 22.186 pixels.
+[J103250-301601_GALEX_NUV] Aperture noise from current random apertures is 0.3923 (in map units).
+[J103250-301601_GALEX_NUV] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J103250-301601_GALEX_NUV] Aperture noise from current random apertures is 0.2605 (in map units).
+[J103250-301601_GALEX_NUV] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J103250-301601_GALEX_NUV] Aperture noise from current random apertures is 0.2214 (in map units).
+[J103250-301601_GALEX_NUV] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J103250-301601_GALEX_NUV] Aperture noise from current random apertures is 0.2402 (in map units).
+[J103250-301601_GALEX_NUV] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J103250-301601_GALEX_NUV] Aperture noise from current random apertures is 0.1579 (in map units).
+[J103250-301601_GALEX_NUV] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J103250-301601_GALEX_NUV] Aperture noise from current random apertures is 0.1159 (in map units).
+[J103250-301601_GALEX_NUV] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J103250-301601_GALEX_NUV] Aperture noise from current random apertures is 0.1060 (in map units).
+[J103250-301601_GALEX_NUV] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J103250-301601_GALEX_NUV] Aperture noise from current random apertures is 0.07629 (in map units).
+[J103250-301601_GALEX_NUV] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J103250-301601_GALEX_NUV] Aperture noise from current random apertures is 0.06430 (in map units).
+[J103250-301601_GALEX_NUV] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J103250-301601_GALEX_NUV] Aperture noise from current random apertures is 0.05485 (in map units).
+[J103250-301601_GALEX_NUV] Final aperture noise is 0.7143 (in map units).
+[J103250-301601_GALEX_NUV] Calibration uncertainty is 1.201 (in map units).
+[J103250-301601_GALEX_NUV] Final source flux and uncertainty is 44.49 +/- 1.398 (in map units).
+[J103250-301601_WISE_12] Reading in FITS data.
+[J103250-301601_WISE_12] Determining properties of map.
+[J103250-301601_WISE_12] Determining if (and how) background is significnatly variable.
+[J103250-301601_WISE_12] Background is not significnatly variable; leaving image unaltered.
+[J103250-301601_WISE_12] Performing aperture photometry.
+[J103250-301601_WISE_12] Source flux is 3.089e+5 (in map units).
+[J103250-301601_WISE_12] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J103250-301601_WISE_12] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 14 could be placed); switching to aperture extrapolation.
+[J103250-301601_WISE_12] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J103250-301601_WISE_12] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_WISE_12] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J103250-301601_WISE_12] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_WISE_12] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J103250-301601_WISE_12] Aperture noise from current random apertures is 2.583e+4 (in map units).
+[J103250-301601_WISE_12] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J103250-301601_WISE_12] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_WISE_12] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J103250-301601_WISE_12] Aperture noise from current random apertures is 1.305e+4 (in map units).
+[J103250-301601_WISE_12] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J103250-301601_WISE_12] Aperture noise from current random apertures is 9602 (in map units).
+[J103250-301601_WISE_12] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J103250-301601_WISE_12] Aperture noise from current random apertures is 7686 (in map units).
+[J103250-301601_WISE_12] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J103250-301601_WISE_12] Aperture noise from current random apertures is 7202 (in map units).
+[J103250-301601_WISE_12] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J103250-301601_WISE_12] Aperture noise from current random apertures is 5777 (in map units).
+[J103250-301601_WISE_12] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J103250-301601_WISE_12] Aperture noise from current random apertures is 4255 (in map units).
+[J103250-301601_WISE_12] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J103250-301601_WISE_12] Aperture noise from current random apertures is 3431 (in map units).
+[J103250-301601_WISE_12] Finding aperture noise for mini-apertures of radius 2.4883 pixels.
+[J103250-301601_WISE_12] Aperture noise from current random apertures is 2958 (in map units).
+[J103250-301601_WISE_12] Finding aperture noise for mini-apertures of radius 2.0736 pixels.
+[J103250-301601_WISE_12] Aperture noise from current random apertures is 2314 (in map units).
+[J103250-301601_WISE_12] Final aperture noise is 4.924e+4 (in map units).
+[J103250-301601_WISE_12] Calibration uncertainty is 1.421e+4 (in map units).
+[J103250-301601_WISE_12] Final source flux and uncertainty is 3.089e+5 +/- 5.125e+4 (in map units).
+[J103250-301601_DECaLS_g] Reading in FITS data.
+[J103250-301601_DECaLS_g] Determining properties of map.
+[J103250-301601_DECaLS_g] Determining if (and how) background is significnatly variable.
+[J103250-301601_DECaLS_g] Background is not significnatly variable; leaving image unaltered.
+[J103250-301601_DECaLS_g] Performing aperture photometry.
+[J103250-301601_DECaLS_g] Source flux is 3954 (in map units).
+[J103250-301601_DECaLS_g] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J103250-301601_DECaLS_g] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 13 could be placed); switching to aperture extrapolation.
+[J103250-301601_DECaLS_g] Finding aperture noise for mini-apertures of radius 95.396 pixels.
+[J103250-301601_DECaLS_g] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_DECaLS_g] Finding aperture noise for mini-apertures of radius 79.496 pixels.
+[J103250-301601_DECaLS_g] Unable to place sufficient number of mini-apertures at this radius.
+[J103250-301601_DECaLS_g] Finding aperture noise for mini-apertures of radius 66.247 pixels.
+[J103250-301601_DECaLS_g] Aperture noise from current random apertures is 72.62 (in map units).
+[J103250-301601_DECaLS_g] Finding aperture noise for mini-apertures of radius 55.206 pixels.
+[J103250-301601_DECaLS_g] Aperture noise from current random apertures is 48.10 (in map units).
+[J103250-301601_DECaLS_g] Finding aperture noise for mini-apertures of radius 46.005 pixels.
+[J103250-301601_DECaLS_g] Aperture noise from current random apertures is 24.29 (in map units).
+[J103250-301601_DECaLS_g] Finding aperture noise for mini-apertures of radius 38.337 pixels.
+[J103250-301601_DECaLS_g] Aperture noise from current random apertures is 6.935 (in map units).
+[J103250-301601_DECaLS_g] Finding aperture noise for mini-apertures of radius 31.947 pixels.
+[J103250-301601_DECaLS_g] Aperture noise from current random apertures is 3.418 (in map units).
+[J103250-301601_DECaLS_g] Finding aperture noise for mini-apertures of radius 26.623 pixels.
+[J103250-301601_DECaLS_g] Aperture noise from current random apertures is 3.003 (in map units).
+[J103250-301601_DECaLS_g] Finding aperture noise for mini-apertures of radius 22.186 pixels.
+[J103250-301601_DECaLS_g] Aperture noise from current random apertures is 1.761 (in map units).
+[J103250-301601_DECaLS_g] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J103250-301601_DECaLS_g] Aperture noise from current random apertures is 1.411 (in map units).
+[J103250-301601_DECaLS_g] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J103250-301601_DECaLS_g] Aperture noise from current random apertures is 1.049 (in map units).
+[J1008/12/2026 07:31:54.198 ! VisibleDeprecationWarning: Reading unicode strings without specifying the encoding argument is deprecated. Set the encoding, use None for the system default. [file:/home/ubuntu/CAAPR/CAAPR/CAAPR_IO/CAAPR_IO.py, line:427]
+3250-301601_DECaLS_g] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J103250-301601_DECaLS_g] Aperture noise from current random apertures is 0.7541 (in map units).
+[J103250-301601_DECaLS_g] Final aperture noise is 459.9 (in map units).
+[J103250-301601_DECaLS_g] Calibration uncertainty is 39.54 (in map units).
+[J103250-301601_DECaLS_g] Final source flux and uncertainty is 3954 +/- 461.6 (in map units).
+[J103250-301601] Writing photometry to file.
+[J103250-301601] Time taken performing actual photometry: 668.3 seconds.
+[J103250-301601] Total time taken for souce: 680.2 seconds.
+[J103250-301601] CAAPR estimated completion at: 07:31:54 Tue 08 Dec 2026.
+CAAPR-GALAXY J103250-301601 ok 680.3 s exceptions=0
+[CAAPR] Warning: Output directory already exists; some files may be overridden
+[CAAPR] 1 target objects to be processed.
+[J130706-171551] Processing target J130706-171551.
+[J130706-171551_WISE_3.4] Reading in FITS data.
+[J130706-171551_WISE_3.4] Determining properties of map.
+[J130706-171551_WISE_3.4] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J130706-171551_WISE_3.4] Making preliminary per-pixel noise measurement.
+[J130706-171551_WISE_3.4] Finding contiguous significant pixels around target.
+[J130706-171551_WISE_3.4] Fitting ellipse to perimeter of contiguous significant pixels.
+[J130706-171551_WISE_3.4] Ellipse angle: 131.4 degrees; Ellipse axial ratio: 2.180.
+[J130706-171551_WISE_3.4] Determining if (and how) background is significnatly variable.
+[J130706-171551_WISE_3.4] Background is not significnatly variable; leaving image unaltered.
+[J130706-171551_WISE_3.4] Commencing determination of appropriate size for source aperture.
+[J130706-171551_WISE_3.4] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J130706-171551_WISE_3.4] No NaN pixels within coverage area; convolving using quick method.
+[J130706-171551_WISE_3.4] Constructing arrays of transposed radial coordinates.
+[J130706-171551_WISE_3.4] Finding size of target source with coarse analysis.
+[J130706-171551_WISE_3.4] Course analysis finds that radial SNR=2 between semi-major axes of 23.86 and 26.37 arcseconds.
+[J130706-171551_WISE_3.4] Refining size of target source with more precise analysis.
+[J130706-171551_WISE_3.4] Precision analysis finds that radial SNR=2 at semi-major axis of 23.87 arcseconds.
+[J130706-171551_WISE_22] Reading in FITS data.
+[J130706-171551_WISE_22] Determining properties of map.
+[J130706-171551_WISE_22] No aperture fitting required from this source in this band.
+[J130706-171551_DECaLS_z] Reading in FITS data.
+[J130706-171551_DECaLS_z] Determining properties of map.
+[J130706-171551_DECaLS_z] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J130706-171551_DECaLS_z] Making preliminary per-pixel noise measurement.
+[J130706-171551_DECaLS_z] Finding contiguous significant pixels around target.
+[J130706-171551_DECaLS_z] Fitting ellipse to perimeter of contiguous significant pixels.
+[J130706-171551_DECaLS_z] Ellipse angle: -39.18 degrees; Ellipse axial ratio: 2.852.
+[J130706-171551_DECaLS_z] Determining if (and how) background is significnatly variable.
+[J130706-171551_DECaLS_z] Background is not significnatly variable; leaving image unaltered.
+[J130706-171551_DECaLS_z] Commencing determination of appropriate size for source aperture.
+[J130706-171551_DECaLS_z] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J130706-171551_DECaLS_z] No NaN pixels within coverage area; convolving using quick method.
+[J130706-171551_DECaLS_z] Constructing arrays of transposed radial coordinates.
+[J130706-171551_DECaLS_z] Finding size of target source with coarse analysis.
+[J130706-171551_DECaLS_z] Course analysis finds that radial SNR=2 between semi-major axes of 19.46 and 20.43 arcseconds.
+[J130706-171551_DECaLS_z] Refining size of target source with more precise analysis.
+[J130706-171551_DECaLS_z] Precision analysis finds that radial SNR=2 at semi-major axis of 20.11 arcseconds.
+[J130706-171551_WISE_4.6] Reading in FITS data.
+[J130706-171551_WISE_4.6] Determining properties of map.
+[J130706-171551_WISE_4.6] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J130706-171551_WISE_4.6] Making preliminary per-pixel noise measurement.
+[J130706-171551_WISE_4.6] Finding contiguous significant pixels around target.
+[J130706-171551_WISE_4.6] Fitting ellipse to perimeter of contiguous significant pixels.
+[J130706-171551_WISE_4.6] Ellipse angle: -7.494 degrees; Ellipse axial ratio: 1.000.
+[J130706-171551_WISE_4.6] Determining if (and how) background is significnatly variable.
+[J130706-171551_WISE_4.6] Background is not significnatly variable; leaving image unaltered.
+[J130706-08/12/2026 07:31:55.858 ! RuntimeWarning: Mean of empty slice. [file:/home/ubuntu/mm/envs/caapr/lib/python2.7/site-packages/numpy/core/fromnumeric.py, line:3118]
+08/12/2026 07:31:55.858 ! RuntimeWarning: invalid value encountered in true_divide [file:/home/ubuntu/mm/envs/caapr/lib/python2.7/site-packages/numpy/core/_methods.py, line:85]
+08/12/2026 07:31:55.858 ! RuntimeWarning: Degrees of freedom <= 0 for slice [file:/home/ubuntu/mm/envs/caapr/lib/python2.7/site-packages/numpy/core/_methods.py, line:140]
+08/12/2026 07:31:55.858 ! RuntimeWarning: invalid value encountered in true_divide [file:/home/ubuntu/mm/envs/caapr/lib/python2.7/site-packages/numpy/core/_methods.py, line:110]
+08/12/2026 07:31:55.858 ! RuntimeWarning: invalid value encountered in true_divide [file:/home/ubuntu/mm/envs/caapr/lib/python2.7/site-packages/numpy/core/_methods.py, line:132]
+171551_WISE_4.6] Commencing determination of appropriate size for source aperture.
+[J130706-171551_WISE_4.6] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J130706-171551_WISE_4.6] No NaN pixels within coverage area; convolving using quick method.
+[J130706-171551_WISE_4.6] Constructing arrays of transposed radial coordinates.
+[J130706-171551_WISE_4.6] Finding size of target source with coarse analysis.
+[J130706-171551_WISE_4.6] Course analysis finds that radial SNR=2 between semi-major axes of 11.20 and 13.18 arcseconds.
+[J130706-171551_WISE_4.6] Refining size of target source with more precise analysis.
+[J130706-171551_WISE_4.6] Precision analysis finds that radial SNR=2 at semi-major axis of 11.33 arcseconds.
+[J130706-171551_GALEX_FUV] Reading in FITS data.
+[J130706-171551_GALEX_FUV] Determining properties of map.
+[J130706-171551_GALEX_FUV] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J130706-171551_GALEX_FUV] Making preliminary per-pixel noise measurement.
+[J130706-171551_GALEX_FUV] Finding contiguous significant pixels around target.
+[J130706-171551_GALEX_FUV] Fitting ellipse to perimeter of contiguous significant pixels.
+[J130706-171551_GALEX_FUV] Ellipse angle: 2.619e-14 degrees; Ellipse axial ratio: 1.011.
+[J130706-171551_GALEX_FUV] Determining if (and how) background is significnatly variable.
+[J130706-171551_GALEX_FUV] Background is not significnatly variable; leaving image unaltered.
+[J130706-171551_GALEX_FUV] Commencing determination of appropriate size for source aperture.
+[J130706-171551_GALEX_FUV] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J130706-171551_GALEX_FUV] No NaN pixels within coverage area; convolving using quick method.
+[J130706-171551_GALEX_FUV] Constructing arrays of transposed radial coordinates.
+[J130706-171551_GALEX_FUV] Finding size of target source with coarse analysis.
+[J130706-171551_GALEX_FUV] Course analysis finds that radial SNR=2 between semi-major axes of 5.464 and 6.039 arcseconds.
+[J130706-171551_GALEX_FUV] Refining size of target source with more precise analysis.
+[J130706-171551_GALEX_FUV] Precision analysis finds that radial SNR=2 at semi-major axis of 5.887 arcseconds.
+[J130706-171551_DECaLS_r] Reading in FITS data.
+[J130706-171551_DECaLS_r] Determining properties of map.
+[J130706-171551_DECaLS_r] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J130706-171551_DECaLS_r] Making preliminary per-pixel noise measurement.
+[J130706-171551_DECaLS_r] Finding contiguous significant pixels around target.
+[J130706-171551_DECaLS_r] Fitting ellipse to perimeter of contiguous significant pixels.
+[J130706-171551_DECaLS_r] Ellipse angle: -39.48 degrees; Ellipse axial ratio: 2.163.
+[J130706-171551_DECaLS_r] Determining if (and how) background is significnatly variable.
+[J130706-171551_DECaLS_r] Background is not significnatly variable; leaving image unaltered.
+[J130706-171551_DECaLS_r] Commencing determination of appropriate size for source aperture.
+[J130706-171551_DECaLS_r] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J130706-171551_DECaLS_r] No NaN pixels within coverage area; convolving using quick method.
+[J130706-171551_DECaLS_r] Constructing arrays of transposed radial coordinates.
+[J130706-171551_DECaLS_r] Finding size of target source with coarse analysis.
+[J130706-171551_DECaLS_r] Course analysis finds that radial SNR=2 between semi-major axes of 26.73 and 28.07 arcseconds.
+[J130706-171551_DECaLS_r] Refining size of target source with more precise analysis.
+[J130706-171551_DECaLS_r] Precision analysis finds that radial SNR=2 at semi-major axis of 28.05 arcseconds.
+[J130706-171551_GALEX_NUV] Reading in FITS data.
+[J130706-171551_GALEX_NUV] Determining properties of map.
+[J130706-171551_GALEX_NUV] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J130706-171551_GALEX_NUV] Making preliminary per-pixel noise measurement.
+[J130706-171551_GALEX_NUV] Finding contiguous significant pixels around target.
+[J130706-171551_GALEX_NUV] Fitting ellipse to perimeter of contiguous significant pixels.
+[J130706-171551_GALEX_NUV] Ellipse angle: 129.7 degrees; Ellipse axial ratio: 1.000.
+[J130706-171551_GALEX_NUV] Determining if (and how) background is significnatly variable.
+[J130706-171551_GALEX_NUV] Background is not significnatly variable; leaving image unaltered.
+[J130706-171551_GALEX_NUV] Commencing determination of appropriate size for source aperture.
+[J130706-171551_GALEX_NUV] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J130706-171551_GALEX_NUV] No NaN pixels within coverage area; convolving using quick method.
+[J130706-171551_GALEX_NUV] Constructing arrays of transposed radial coordinates.
+[J130706-171551_GALEX_NUV] Finding size of target source with coarse analysis.
+[J130706-171551_GALEX_NUV] Course analysis finds that radial SNR=2 between semi-major axes of 10.16 and 10.67 arcseconds.
+[J130706-171551_GALEX_NUV] Refining size of target source with more precise analysis.
+[J130706-171551_GALEX_NUV] Precision analysis finds that radial SNR=2 at semi-major axis of 10.66 arcseconds.
+[J130706-171551_WISE_12] Reading in FITS data.
+[J130706-171551_WISE_12] Determining properties of map.
+[J130706-171551_WISE_12] No aperture fitting required from this source in this band.
+[J130706-171551_DECaLS_g] Reading in FITS data.
+[J130706-171551_DECaLS_g] Determining properties of map.
+[J130706-171551_DECaLS_g] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J130706-171551_DECaLS_g] Making preliminary per-pixel noise measurement.
+[J130706-171551_DECaLS_g] Finding contiguous significant pixels around target.
+[J130706-171551_DECaLS_g] Fitting ellipse to perimeter of contiguous significant pixels.
+[J130706-171551_DECaLS_g] Ellipse angle: -41.91 degrees; Ellipse axial ratio: 2.101.
+[J130706-171551_DECaLS_g] Determining if (and how) background is significnatly variable.
+[J130706-171551_DECaLS_g] Background is not significnatly variable; leaving image unaltered.
+[J130706-171551_DECaLS_g] Commencing determination of appropriate size for source aperture.
+[J130706-171551_DECaLS_g] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J130706-171551_DECaLS_g] No NaN pixels within coverage area; convolving using quick method.
+[J130706-171551_DECaLS_g] Constructing arrays of transposed radial coordinates.
+[J130706-171551_DECaLS_g] Finding size of target source with coarse analysis.
+[J130706-171551_DECaLS_g] Course analysis finds that radial SNR=2 between semi-major axes of 26.11 and 27.41 arcseconds.
+[J130706-171551_DECaLS_g] Refining size of target source with more precise analysis.
+[J130706-171551_DECaLS_g] Precision analysis finds that radial SNR=2 at semi-major axis of 27.39 arcseconds.
+[J130706-171551] Combining individual apertures from all bands to generate final aperture.
+[J130706-171551] Final ellipse semi-major axis: 35.14 arcsec; final ellipse angle: -40.34  degrees; final ellipse axial ratio: 2.143.
+[J130706-171551] Writing apertures to file.
+[J130706-171551] Time taken performing aperture fitting: 3.644 seconds.
+[J130706-171551_WISE_3.4] Reading in FITS data.
+[J130706-171551_WISE_3.4] Determining properties of map.
+[J130706-171551_WISE_3.4] Determining if (and how) background is significnatly variable.
+[J130706-171551_WISE_3.4] Background is not significnatly variable; leaving image unaltered.
+[J130706-171551_WISE_3.4] Performing aperture photometry.
+[J130706-171551_WISE_3.4] Source flux is 3657 (in map units).
+[J130706-171551_WISE_3.4] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130706-171551_WISE_3.4] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 35 could be placed); switching to aperture extrapolation.
+[J130706-171551_WISE_3.4] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J130706-171551_WISE_3.4] Aperture noise from current random apertures is 171.4 (in map units).
+[J130706-171551_WISE_3.4] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J130706-171551_WISE_3.4] Aperture noise from current random apertures is 134.5 (in map units).
+[J130706-171551_WISE_3.4] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J130706-171551_WISE_3.4] Aperture noise from current random apertures is 67.56 (in map units).
+[J130706-171551_WISE_3.4] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J130706-171551_WISE_3.4] Aperture noise from current random apertures is 53.23 (in map units).
+[J130706-171551_WISE_3.4] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J130706-171551_WISE_3.4] Aperture noise from current random apertures is 37.04 (in map units).
+[J130706-171551_WISE_3.4] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J130706-171551_WISE_3.4] Aperture noise from current random apertures is 28.71 (in map units).
+[J130706-171551_WISE_3.4] Finding aperture noise for mini-apertures of radius 2.4883 pixels.
+[J130706-171551_WISE_3.4] Aperture noise from current random apertures is 20.72 (in map units).
+[J130706-171551_WISE_3.4] Finding aperture noise for mini-apertures of radius 2.0736 pixels.
+[J130706-171551_WISE_3.4] Aperture noise from current random apertures is 10.26 (in map units).
+[J130706-171551_WISE_3.4] Finding aperture noise for mini-apertures of radius 1.7279 pixels.
+[J130706-171551_WISE_3.4] Aperture noise from current random apertures is 6.272 (in map units).
+[J130706-171551_WISE_3.4] Finding aperture noise for mini-apertures of radius 1.44 pixels.
+[J130706-171551_WISE_3.4] Aperture noise from current random apertures is 7.578 (in map units).
+[J130706-171551_WISE_3.4] Final aperture noise is 251.1 (in map units).
+[J130706-171551_WISE_3.4] Calibration uncertainty is 106.1 (in map units).
+[J130706-171551_WISE_3.4] Final source flux and uncertainty is 3657 +/- 272.6 (in map units).
+[J130706-171551_WISE_22] Reading in FITS data.
+[J130706-171551_WISE_22] Determining properties of map.
+[J130706-171551_WISE_22] Determining if (and how) background is significnatly variable.
+[J130706-171551_WISE_22] Background is not significnatly variable; leaving image unaltered.
+[J130706-171551_WISE_22] Performing aperture photometry.
+[J130706-171551_WISE_22] Source flux is -8.974e+4 (in map units).
+[J130706-171551_WISE_22] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130706-171551_WISE_22] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 35 could be placed); switching to aperture extrapolation.
+[J130706-171551_WISE_22] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J130706-171551_WISE_22] Aperture noise from current random apertures is 1.009e+5 (in map units).
+[J130706-171551_WISE_22] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J130706-171551_WISE_22] Unable to place sufficient number of mini-apertures at this radius.
+[J130706-171551_WISE_22] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J130706-171551_WISE_22] Aperture noise from current random apertures is 6.998e+4 (in map units).
+[J130706-171551_WISE_22] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J130706-171551_WISE_22] Aperture noise from current random apertures is 5.453e+4 (in map units).
+[J130706-171551_WISE_22] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J130706-171551_WISE_22] Aperture noise from current random apertures is 4.467e+4 (in map units).
+[J130706-171551_WISE_22] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J130706-171551_WISE_22] Aperture noise from current random apertures is 3.828e+4 (in map units).
+[J130706-171551_WISE_22] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J130706-171551_WISE_22] Aperture noise from current random apertures is 3.134e+4 (in map units).
+[J130706-171551_WISE_22] Finding aperture noise for mini-apertures of radius 2.4883 pixels.
+[J130706-171551_WISE_22] Aperture noise from current random apertures is 2.272e+4 (in map units).
+[J130706-171551_WISE_22] Finding aperture noise for mini-apertures of radius 2.0736 pixels.
+[J130706-171551_WISE_22] Aperture noise from current random apertures is 1.918e+4 (in map units).
+[J130706-171551_WISE_22] Finding aperture noise for mini-apertures of radius 1.7279 pixels.
+[J130706-171551_WISE_22] Aperture noise from current random apertures is 1.557e+4 (in map units).
+[J130706-171551_WISE_22] Finding aperture noise for mini-apertures of radius 1.44 pixels.
+[J130706-171551_WISE_22] Aperture noise from current random apertures is 8830 (in map units).
+[J130706-171551_WISE_22] Final aperture noise is 1.047e+5 (in map units).
+[J130706-171551_WISE_22] Calibration uncertainty is 5025 (in map units).
+[J130706-171551_WISE_22] Final source flux and uncertainty is -8.974e+4 +/- 1.048e+5 (in map units).
+[J130706-171551_DECaLS_z] Reading in FITS data.
+[J130706-171551_DECaLS_z] Determining properties of map.
+[J130706-171551_DECaLS_z] Determining if (and how) background is significnatly variable.
+[J130706-171551_DECaLS_z] Background is not significnatly variable; leaving image unaltered.
+[J130706-171551_DECaLS_z] Performing aperture photometry.
+[J130706-171551_DECaLS_z] Source flux is 564.8 (in map units).
+[J130706-171551_DECaLS_z] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130706-171551_DECaLS_z] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 34 could be placed); switching to aperture extrapolation.
+[J130706-171551_DECaLS_z] Finding aperture noise for mini-apertures of radius 38.337 pixels.
+[J130706-171551_DECaLS_z] Aperture noise from current random apertures is 6.093 (in map units).
+[J130706-171551_DECaLS_z] Finding aperture noise for mini-apertures of radius 31.947 pixels.
+[J130706-171551_DECaLS_z] Aperture noise from current random apertures is 5.532 (in map units).
+[J130706-171551_DECaLS_z] Finding aperture noise for mini-apertures of radius 26.623 pixels.
+[J130706-171551_DECaLS_z] Aperture noise from current random apertures is 3.603 (in map units).
+[J130706-171551_DECaLS_z] Finding aperture noise for mini-apertures of radius 22.186 pixels.
+[J130706-171551_DECaLS_z] Aperture noise from current random apertures is 2.582 (in map units).
+[J130706-171551_DECaLS_z] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J130706-171551_DECaLS_z] Aperture noise from current random apertures is 1.893 (in map units).
+[J130706-171551_DECaLS_z] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J130706-171551_DECaLS_z] Aperture noise from current random apertures is 1.301 (in map units).
+[J130706-171551_DECaLS_z] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J130706-171551_DECaLS_z] Aperture noise from current random apertures is 1.439 (in map units).
+[J130706-171551_DECaLS_z] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J130706-171551_DECaLS_z] Aperture noise from current random apertures is 0.7432 (in map units).
+[J130706-171551_DECaLS_z] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J130706-171551_DECaLS_z] Aperture noise from current random apertures is 0.6313 (in map units).
+[J130706-171551_DECaLS_z] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J130706-171551_DECaLS_z] Aperture noise from current random apertures is 0.5818 (in map units).
+[J130706-171551_DECaLS_z] Final aperture noise is 8.582 (in map units).
+[J130706-171551_DECaLS_z] Calibration uncertainty is 5.648 (in map units).
+[J130706-171551_DECaLS_z] Final source flux and uncertainty is 564.8 +/- 10.27 (in map units).
+[J130706-171551_WISE_4.6] Reading in FITS data.
+[J130706-171551_WISE_4.6] Determining properties of map.
+[J130706-171551_WISE_4.6] Determining if (and how) background is significnatly variable.
+[J130706-171551_WISE_4.6] Background is not significnatly variable; leaving image unaltered.
+[J130706-171551_WISE_4.6] Performing aperture photometry.
+[J130706-171551_WISE_4.6] Source flux is 2891 (in map units).
+[J130706-171551_WISE_4.6] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130706-171551_WISE_4.6] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 35 could be placed); switching to aperture extrapolation.
+[J130706-171551_WISE_4.6] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J130706-171551_WISE_4.6] Aperture noise from current random apertures is 204.8 (in map units).
+[J130706-171551_WISE_4.6] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J130706-171551_WISE_4.6] Unable to place sufficient number of mini-apertures at this radius.
+[J130706-171551_WISE_4.6] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J130706-171551_WISE_4.6] Aperture noise from current random apertures is 129.0 (in map units).
+[J130706-171551_WISE_4.6] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J130706-171551_WISE_4.6] Aperture noise from current random apertures is 95.30 (in map units).
+[J130706-171551_WISE_4.6] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J130706-171551_WISE_4.6] Aperture noise from current random apertures is 83.04 (in map units).
+[J130706-171551_WISE_4.6] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J130706-171551_WISE_4.6] Aperture noise from current random apertures is 50.83 (in map units).
+[J130706-171551_WISE_4.6] Finding aperture noise for mini-apertures of radius 2.4883 pixels.
+[J130706-171551_WISE_4.6] Aperture noise from current random apertures is 42.26 (in map units).
+[J130706-171551_WISE_4.6] Finding aperture noise for mini-apertures of radius 2.0736 pixels.
+[J130706-171551_WISE_4.6] Aperture noise from current random apertures is 34.71 (in map units).
+[J130706-171551_WISE_4.6] Finding aperture noise for mini-apertures of radius 1.7279 pixels.
+[J130706-171551_WISE_4.6] Aperture noise from current random apertures is 18.54 (in map units).
+[J130706-171551_WISE_4.6] Finding aperture noise for mini-apertures of radius 1.44 pixels.
+[J130706-171551_WISE_4.6] Aperture noise from current random apertures is 14.98 (in map units).
+[J130706-171551_WISE_4.6] Finding aperture noise for mini-apertures of radius 1.2 pixels.
+[J130706-171551_WISE_4.6] Aperture noise from current random apertures is 13.12 (in map units).
+[J130706-171551_WISE_4.6] Final aperture noise is 273.8 (in map units).
+[J130706-171551_WISE_4.6] Calibration uncertainty is 98.28 (in map units).
+[J130706-171551_WISE_4.6] Final source flux and uncertainty is 2891 +/- 290.9 (in map units).
+[J130706-171551_GALEX_FUV] Reading in FITS data.
+[J130706-171551_GALEX_FUV] Determining properties of map.
+[J130706-171551_GALEX_FUV] Determining if (and how) background is significnatly variable.
+[J130706-171551_GALEX_FUV] Background is not significnatly variable; leaving image unaltered.
+[J130706-171551_GALEX_FUV] Performing aperture photometry.
+[J130706-171551_GALEX_FUV] Source flux is 1.051 (in map units).
+[J130706-171551_GALEX_FUV] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130706-171551_GALEX_FUV] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 39 could be placed); switching to aperture extrapolation.
+[J130706-171551_GALEX_FUV] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J130706-171551_GALEX_FUV] Aperture noise from current random apertures is 0.1284 (in map units).
+[J130706-171551_GALEX_FUV] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J130706-171551_GALEX_FUV] Aperture noise from current random apertures is 0.09778 (in map units).
+[J130706-171551_GALEX_FUV] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J130706-171551_GALEX_FUV] Aperture noise from current random apertures is 0.05587 (in map units).
+[J130706-171551_GALEX_FUV] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J130706-171551_GALEX_FUV] Aperture noise from current random apertures is 0.05019 (in map units).
+[J130706-171551_GALEX_FUV] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J130706-171551_GALEX_FUV] Aperture noise from current random apertures is 0.03491 (in map units).
+[J130706-171551_GALEX_FUV] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J130706-171551_GALEX_FUV] Aperture noise from current random apertures is 0.02793 (in map units).
+[J130706-171551_GALEX_FUV] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J130706-171551_GALEX_FUV] Aperture noise from current random apertures is 0.01524 (in map units).
+[J130706-171551_GALEX_FUV] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J130706-171551_GALEX_FUV] Aperture noise from current random apertures is 0.01173 (in map units).
+[J130706-171551_GALEX_FUV] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J130706-171551_GALEX_FUV] Aperture noise from current random apertures is 9.489e-3 (in map units).
+[J130706-171551_GALEX_FUV] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J130706-171551_GALEX_FUV] Aperture noise from current random apertures is 9.540e-3 (in map units).
+[J130706-171551_GALEX_FUV] Final aperture noise is 0.1378 (in map units).
+[J130706-171551_GALEX_FUV] Calibration uncertainty is 0.04729 (in map units).
+[J130706-171551_GALEX_FUV] Final source flux and uncertainty is 1.051 +/- 0.1457 (in map units).
+[J130706-171551_DECaLS_r] Reading in FITS data.
+[J130706-171551_DECaLS_r] Determining properties of map.
+[J130706-171551_DECaLS_r] Determining if (and how) background is significnatly variable.
+[J130706-171551_DECaLS_r] Background is not significnatly variable; leaving image unaltered.
+[J130706-171551_DECaLS_r] Performing aperture photometry.
+[J130706-171551_DECaLS_r] Source flux is 353.0 (in map units).
+[J130706-171551_DECaLS_r] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130706-171551_DECaLS_r] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 40 could be placed); switching to aperture extrapolation.
+[J130706-171551_DECaLS_r] Finding aperture noise for mini-apertures of radius 38.337 pixels.
+[J130706-171551_DECaLS_r] Aperture noise from current random apertures is 4.939 (in map units).
+[J130706-171551_DECaLS_r] Finding aperture noise for mini-apertures of radius 31.947 pixels.
+[J130706-171551_DECaLS_r] Aperture noise from current random apertures is 1.936 (in map units).
+[J130706-171551_DECaLS_r] Finding aperture noise for mini-apertures of radius 26.623 pixels.
+[J130706-171551_DECaLS_r] Aperture noise from current random apertures is 1.073 (in map units).
+[J130706-171551_DECaLS_r] Finding aperture noise for mini-apertures of radius 22.186 pixels.
+[J130706-171551_DECaLS_r] Aperture noise from current random apertures is 0.5970 (in map units).
+[J130706-171551_DECaLS_r] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J130706-171551_DECaLS_r] Aperture noise from current random apertures is 0.5853 (in map units).
+[J130706-171551_DECaLS_r] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J130706-171551_DECaLS_r] Aperture noise from current random apertures is 0.4581 (in map units).
+[J130706-171551_DECaLS_r] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J130706-171551_DECaLS_r] Aperture noise from current random apertures is 0.2865 (in map units).
+[J130706-171551_DECaLS_r] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J130706-171551_DECaLS_r] Aperture noise from current random apertures is 0.2862 (in map units).
+[J130706-171551_DECaLS_r] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J130706-171551_DECaLS_r] Aperture noise from current random apertures is 0.1985 (in map units).
+[J130706-171551_DECaLS_r] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J130706-171551_DECaLS_r] Aperture noise from current random apertures is 0.1383 (in map units).
+[J130706-171551_DECaLS_r] Final aperture noise is 5.956 (in map units).
+[J130706-171551_DECaLS_r] Calibration uncertainty is 3.530 (in map units).
+[J130706-171551_DECaLS_r] Final source flux and uncertainty is 353.0 +/- 6.924 (in map units).
+[J130706-171551_GALEX_NUV] Reading in FITS data.
+[J130706-171551_GALEX_NUV] Determining properties of map.
+[J130706-171551_GALEX_NUV] Determining if (and how) background is significnatly variable.
+[J130706-171551_GALEX_NUV] Background is not significnatly variable; leaving image unaltered.
+[J130706-171551_GALEX_NUV] Performing aperture photometry.
+[J130706-171551_GALEX_NUV] Source flux is 3.166 (in map units).
+[J130706-171551_GALEX_NUV] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130706-171551_GALEX_NUV] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 38 could be placed); switching to aperture extrapolation.
+[J130706-171551_GALEX_NUV] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J130706-171551_GALEX_NUV] Aperture noise from current random apertures is 0.1021 (in map units).
+[J130706-171551_GALEX_NUV] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J130706-171551_GALEX_NUV] Aperture noise from current random apertures is 0.06930 (in map units).
+[J130706-171551_GALEX_NUV] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J130706-171551_GALEX_NUV] Aperture noise from current random apertures is 0.05237 (in map units).
+[J130706-171551_GALEX_NUV] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J130706-171551_GALEX_NUV] Aperture noise from current random apertures is 0.04627 (in map units).
+[J130706-171551_GALEX_NUV] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J130706-171551_GALEX_NUV] Aperture noise from current random apertures is 0.03114 (in map units).
+[J130706-171551_GALEX_NUV] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J130706-171551_GALEX_NUV] Aperture noise from current random apertures is 0.02729 (in map units).
+[J130706-171551_GALEX_NUV] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J130706-171551_GALEX_NUV] Aperture noise from current random apertures is 0.02571 (in map units).
+[J130706-171551_GALEX_NUV] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J130706-171551_GALEX_NUV] Aperture noise from current random apertures is 0.01612 (in map units).
+[J130706-171551_GALEX_NUV] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J130706-171551_GALEX_NUV] Aperture noise from current random apertures is 0.01144 (in map units).
+[J130706-171551_GALEX_NUV] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J130706-171551_GALEX_NUV] Aperture noise from current random apertures is 0.01303 (in map units).
+[J130706-171551_GALEX_NUV] Final aperture noise is 0.1017 (in map units).
+[J130706-171551_GALEX_NUV] Calibration uncertainty is 0.08547 (in map units).
+[J130706-171551_GALEX_NUV] Final source flux and uncertainty is 3.166 +/- 0.1329 (in map units).
+[J130706-171551_WISE_12] Reading in FITS data.
+[J130706-171551_WISE_12] Determining properties of map.
+[J130706-171551_WISE_12] Determining if (and how) background is significnatly variable.
+[J130706-171551_WISE_12] Background is not significnatly variable; leaving image unaltered.
+[J130706-171551_WISE_12] Performing aperture photometry.
+[J130706-171551_WISE_12] Source flux is 1.457e+4 (in map units).
+[J130706-171551_WISE_12] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130706-171551_WISE_12] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 37 could be placed); switching to aperture extrapolation.
+[J130706-171551_WISE_12] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J130706-171551_WISE_12] Aperture noise from current random apertures is 5367 (in map units).
+[J130706-171551_WISE_12] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J130706-171551_WISE_12] Aperture noise from current random apertures is 4194 (in map units).
+[J130706-171551_WISE_12] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J130706-171551_WISE_12] Aperture noise from current random apertures is 3683 (in map units).
+[J130706-171551_WISE_12] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J130706-171551_WISE_12] Unable to place sufficient number of mini-apertures at this radius.
+[J130706-171551_WISE_12] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J130706-171551_WISE_12] Aperture noise from current random apertures is 2169 (in map units).
+[J130706-171551_WISE_12] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J130706-171551_WISE_12] Aperture noise from current random apertures is 1971 (in map units).
+[J130706-171551_WISE_12] Finding aperture noise for mini-apertures of radius 2.4883 pixels.
+[J130706-171551_WISE_12] Aperture noise from current random apertures is 1470 (in map units).
+[J130706-171551_WISE_12] Finding aperture noise for mini-apertures of radius 2.0736 pixels.
+[J130706-171551_WISE_12] Aperture noise from current random apertures is 1399 (in map units).
+[J130706-171551_WISE_12] Finding aperture noise for mini-apertures of radius 1.7279 pixels.
+[J130706-171551_WISE_12] Aperture noise from current random apertures is 983.9 (in map units).
+[J130706-171551_WISE_12] Finding aperture noise for mini-apertures of radius 1.44 pixels.
+[J130706-171551_WISE_12] Aperture noise from current random apertures is 882.8 (in map units).
+[J130706-171551_WISE_12] Finding aperture noise for mini-apertures of radius 1.2 pixels.
+[J130706-171551_WISE_12] Aperture noise from current random apertures is 645.6 (in map units).
+[J130706-171551_WISE_12] Final aperture noise is 6471 (in map units).
+[J130706-171551_WISE_12] Calibration uncertainty is 670.1 (in map units).
+[J130706-171551_WISE_12] Final source flux and uncertainty is 1.457e+4 +/- 6505 (in map units).
+[J130706-171551_DECaLS_g] Reading in FITS data.
+[J130706-171551_DECaLS_g] Determining properties of map.
+[J130706-171551_DECaLS_g] Determining if (and how) background is significnatly variable.
+[J130706-171551_DECaLS_g] Background is not significnatly variable; leaving image unaltered.
+[J130706-171551_DECaLS_g] Performing aperture photometry.
+[J130706-171551_DECaLS_g] Source flux is 217.4 (in map units).
+[J130706-171551_DECaLS_g] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J130706-171551_DECaLS_g] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 42 could be placed); switching to aperture extrapolation.
+[J130706-171551_DECaLS_g] Finding aperture noise for mini-apertures of radius 38.337 pixels.
+[J130706-171551_DECaLS_g] Aperture noise from current random apertures is 1.642 (in map units).
+[J130706-171551_DECaLS_g] Finding aperture noise for mini-apertures of radius 31.947 pixels.
+[J130706-171551_DECaLS_g] Aperture noise from current random apertures is 1.095 (in map units).
+[J130706-171551_DECaLS_g] Finding aperture noise for mini-apertures of radius 26.623 pixels.
+[J130706-171551_DECaLS_g] Aperture noise from current random apertures is 0.7217 (in map units).
+[J130706-171551_DECaLS_g] Finding aperture noise for mini-apertures of radius 22.186 pixels.
+[J130706-171551_DECaLS_g] Aperture noise from current random apertures is 0.5132 (in map units).
+[J130706-171551_DECaLS_g] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J130706-171551_DECaLS_g] Aperture noise from current random apertures is 0.4756 (in map units).
+[J130706-171551_DECaLS_g] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J130706-171551_DECaLS_g] Aperture noise from current random apertures is 0.2752 (in map units).
+[J130706-171551_DECaLS_g] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J130706-171551_DECaLS_g] Aperture noise from current random apertures is 0.2266 (in map units).
+[J130706-171551_DECaLS_g] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J130706-171551_DECaLS_g] Aperture noise from current random apertures is 0.1751 (in map units).
+[J130706-171551_DECaLS_g] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J130706-171551_DECaLS_g] Aperture noise from current random apertures is 0.1617 (in map units).
+[J130706-171551_DECaLS_g] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J130706-171551_DECaLS_g] Aperture noise from current random apertures is 0.1110 (in map units).
+[J130706-171551_DECaLS_g] Final aperture noise is 2.130 (in map units).
+[J130706-171551_DECaLS_g] Calibration uncertainty is 2.174 (in map units).
+[J130706-171551_DECaLS_g] Final source flux and uncertainty is 217.4 +/- 3.043 (in map units).
+[J130706-171551] Writing photometry to file.
+[J130706-171551] Time taken performing actual photometry: 221.1 seconds.
+[J130706-171551] Total time taken for souce: 224.9 seconds.
+[J130706-171551] CAAPR estimated completion at: 07:35:39 Tue 08 Dec 2026.
+CAAPR-GALAXY J130706-171551 ok 225.0 s exceptions=0
+[CAAPR] Warning: Output directory already exists; some files may be overridden
+[CAAPR] 1 target objects to be processed.
+[J133440-232652] Processing target J133440-232652.
+[J133440-232652_WISE_3.4] Reading in FITS data.
+[J133440-232652_WISE_3.4] Determining properties of map.
+[J133440-232652_WISE_3.4] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J133440-232652_WISE_3.4] Making preliminary per-pixel noise measurement.
+[J133440-232652_WISE_3.4] Finding contiguous significant pixels around target.
+[J133440-232652_WISE_3.4] Fitting ellipse to perimeter of contiguous significant pixels.
+[J133440-232652_WISE_3.4] Ellipse angle: -25.21 degrees; Ellipse axial ratio: 2.183.
+[J133440-232652_WISE_3.4] Determining if (and how) background is significnatly variable.
+[J133440-232652_WISE_3.4] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_WISE_3.4] Commencing determination of appropriate size for source aperture.
+[J133440-232652_WISE_3.4] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J133440-232652_WISE_3.4] No NaN pixels within coverage area; convolving using quick method.
+[J133440-232652_WISE_3.4] Constructing arrays of transposed radial coordinates.
+[J133440-232652_WISE_3.4] Finding size of target source with coarse analysis.
+[J133440-232652_WISE_3.4] Course analysis finds that radial SNR=2 between semi-major axes of 41.87 and 57.57 arcseconds.
+[J133440-232652_WISE_3.4] Refining size of target source with more precise analysis.
+[J133440-232652_WISE_3.4] Precision analysis finds that radial SNR=2 at semi-major axis of 49.41 arcseconds.
+[J133440-232652_WISE_22] Reading in FITS data.
+[J133440-232652_WISE_22] Determining properties of map.
+[J133440-232652_WISE_22] No aperture fitting required from this source in this band.
+[J133440-232652_DECaLS_z] Reading in FITS data.
+[J133440-232652_DECaLS_z] Determining properties of map.
+[J133440-232652_DECaLS_z] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J133440-232652_DECaLS_z] Making preliminary per-pixel noise measurement.
+[J133440-232652_DECaLS_z] Finding contiguous significant pixels around target.
+[J133440-232652_DECaLS_z] Fitting ellipse to perimeter of contiguous significant pixels.
+[J133440-232652_DECaLS_z] Ellipse angle: -13.31 degrees; Ellipse axial ratio: 1.800.
+[J133440-232652_DECaLS_z] Determining if (and how) background is significnatly variable.
+[J133440-232652_DECaLS_z] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_DECaLS_z] Commencing determination of appropriate size for source aperture.
+[J133440-232652_DECaLS_z] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J133440-232652_DECaLS_z] No NaN pixels within coverage area; convolving using quick method.
+[J133440-232652_DECaLS_z] Constructing arrays of transposed radial coordinates.
+[J133440-232652_DECaLS_z] Finding size of target source with coarse analysis.
+[J133440-232652_DECaLS_z] Course analysis finds that radial SNR=2 between semi-major axes of 36.03 and 42.03 arcseconds.
+[J133440-232652_DECaLS_z] Refining size of target source with more precise analysis.
+[J133440-232652_DECaLS_z] Precision analysis finds that radial SNR=2 at semi-major axis of 38.64 arcseconds.
+[J133440-232652_WISE_4.6] Reading in FITS data.
+[J133440-232652_WISE_4.6] Determining properties of map.
+[J133440-232652_WISE_4.6] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J133440-232652_WISE_4.6] Making preliminary per-pixel noise measurement.
+[J133440-232652_WISE_4.6] Finding contiguous significant pixels around target.
+[J133440-232652_WISE_4.6] Fitting ellipse to perimeter of contiguous significant pixels.
+[J133440-232652_WISE_4.6] Ellipse angle: -7.996 degrees; Ellipse axial ratio: 1.346.
+[J133440-232652_WISE_4.6] Determining if (and how) background is significnatly variable.
+[J133440-232652_WISE_4.6] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_WISE_4.6] Commencing determination of appropriate size for source aperture.
+[J133440-232652_WISE_4.6] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J133440-232652_WISE_4.6] No NaN pixels within coverage area; convolving using quick method.
+[J133440-232652_WISE_4.6] Constructing arrays of transposed radial coordinates.
+[J133440-232652_WISE_4.6] Finding size of target source with coarse analysis.
+[J133440-232652_WISE_4.6] Course analysis finds that radial SNR=2 between semi-major axes of 41.72 and 46.11 arcseconds.
+[J133440-232652_WISE_4.6] Refining size of target source with more precise analysis.
+[J133440-232652_WISE_4.6] Precision analysis finds that radial SNR=2 at semi-major axis of 41.82 arcseconds.
+[J133440-232652_GALEX_FUV] Reading in FITS data.
+[J133440-232652_GALEX_FUV] Determining properties of map.
+[J133440-232652_GALEX_FUV] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J133440-232652_GALEX_FUV] Making preliminary per-pixel noise measurement.
+[J133440-232652_GALEX_FUV] Finding contiguous significant pixels around target.
+[J133440-232652_GALEX_FUV] Fitting ellipse to perimeter of contiguous significant pixels.
+[J133440-232652_GALEX_FUV] Ellipse angle: 2.619e-14 degrees; Ellipse axial ratio: 1.011.
+[J133440-232652_GALEX_FUV] Determining if (and how) background is significnatly variable.
+[J133440-232652_GALEX_FUV] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_GALEX_FUV] Commencing determination of appropriate size for source aperture.
+[J133440-232652_GALEX_FUV] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J133440-232652_GALEX_FUV] No NaN pixels within coverage area; convolving using quick method.
+[J133440-232652_GALEX_FUV] Constructing arrays of transposed radial coordinates.
+[J133440-232652_GALEX_FUV] Finding size of target source with coarse analysis.
+[J133440-232652_GALEX_FUV] Course analysis finds that radial SNR=2 between semi-major axes of 5.464 and 6.039 arcseconds.
+[J133440-232652_GALEX_FUV] Refining size of target source with more precise analysis.
+[J133440-232652_GALEX_FUV] Precision analysis finds that radial SNR=2 at semi-major axis of 5.836 arcseconds.
+[J133440-232652_DECaLS_r] Reading in FITS data.
+[J133440-232652_DECaLS_r] Determining properties of map.
+[J133440-232652_DECaLS_r] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J133440-232652_DECaLS_r] Making preliminary per-pixel noise measurement.
+[J133440-232652_DECaLS_r] Finding contiguous significant pixels around target.
+[J133440-232652_DECaLS_r] Fitting ellipse to perimeter of contiguous significant pixels.
+[J133440-232652_DECaLS_r] Ellipse angle: -10.94 degrees; Ellipse axial ratio: 1.512.
+[J133440-232652_DECaLS_r] Determining if (and how) background is significnatly variable.
+[J133440-232652_DECaLS_r] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_DECaLS_r] Commencing determination of appropriate size for source aperture.
+[J133440-232652_DECaLS_r] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J133440-232652_DECaLS_r] No NaN pixels within coverage area; convolving using quick method.
+[J133440-232652_DECaLS_r] Constructing arrays of transposed radial coordinates.
+[J133440-232652_DECaLS_r] Finding size of target source with coarse analysis.
+[J133440-232652_DECaLS_r] Course analysis finds that radial SNR=2 between semi-major axes of 33.77 and 41.01 arcseconds.
+[J133440-232652_DECaLS_r] Refining size of target source with more precise analysis.
+[J133440-232652_DECaLS_r] Precision analysis finds that radial SNR=2 at semi-major axis of 37.03 arcseconds.
+[J133440-232652_GALEX_NUV] Reading in FITS data.
+[J133440-232652_GALEX_NUV] Determining properties of map.
+[J133440-232652_GALEX_NUV] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J133440-232652_GALEX_NUV] Making preliminary per-pixel noise measurement.
+[J133440-232652_GALEX_NUV] Finding contiguous significant pixels around target.
+[J133440-232652_GALEX_NUV] Fitting ellipse to perimeter of contiguous significant pixels.
+[J133440-232652_GALEX_NUV] Ellipse angle: 129.7 degrees; Ellipse axial ratio: 1.000.
+[J133440-232652_GALEX_NUV] Determining if (and how) background is significnatly variable.
+[J133440-232652_GALEX_NUV] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_GALEX_NUV] Commencing determination of appropriate size for source aperture.
+[J133440-232652_GALEX_NUV] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J133440-232652_GALEX_NUV] No NaN pixels within coverage area; convolving using quick method.
+[J133440-232652_GALEX_NUV] Constructing arrays of transposed radial coordinates.
+[J133440-232652_GALEX_NUV] Finding size of target source with coarse analysis.
+[J133440-232652_GALEX_NUV] Course analysis finds that radial SNR=2 between semi-major axes of 10.16 and 10.67 arcseconds.
+[J133440-232652_GALEX_NUV] Refining size of target source with more precise analysis.
+[J133440-232652_GALEX_NUV] Precision analysis finds that radial SNR=2 at semi-major axis of 10.67 arcseconds.
+[J133440-232652_WISE_12] Reading in FITS data.
+[J133440-232652_WISE_12] Determining properties of map.
+[J133440-232652_WISE_12] No aperture fitting required from this source in this band.
+[J133440-232652_DECaLS_g] Reading in FITS data.
+[J133440-232652_DECaLS_g] Determining properties of map.
+[J133440-232652_DECaLS_g] Commencing determination of appropriate axial ratio and positional angle for source aperture.
+[J133440-232652_DECaLS_g] Making preliminary per-pixel noise measurement.
+[J133440-232652_DECaLS_g] Finding contiguous significant pixels around target.
+[J133440-232652_DECaLS_g] Fitting ellipse to perimeter of contiguous significant pixels.
+[J133440-232652_DECaLS_g] Ellipse angle: -12.87 degrees; Ellipse axial ratio: 1.782.
+[J133440-232652_DECaLS_g] Determining if (and how) background is significnatly variable.
+[J133440-232652_DECaLS_g] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_DECaLS_g] Commencing determination of appropriate size for source aperture.
+[J133440-232652_DECaLS_g] Convolving map to lower resolution (twice the beam width) for radial analysis.
+[J133440-232652_DECaLS_g] No NaN pixels within coverage area; convolving using quick method.
+[J133440-232652_DECaLS_g] Constructing arrays of transposed radial coordinates.
+[J133440-232652_DECaLS_g] Finding size of target source with coarse analysis.
+[J133440-232652_DECaLS_g] Course analysis finds that radial SNR=2 between semi-major axes of 36.66 and 42.77 arcseconds.
+[J133440-232652_DECaLS_g] Refining size of target source with more precise analysis.
+[J133440-232652_DECaLS_g] Precision analysis finds that radial SNR=2 at semi-major axis of 41.14 arcseconds.
+[J133440-232652] Combining individual apertures from all bands to generate final aperture.
+[J133440-232652] Final ellipse semi-major axis: 61.65 arcsec; final ellipse angle: -18.90  degrees; final ellipse axial ratio: 1.570.
+[J133440-232652] Writing apertures to file.
+[J133440-232652] Time taken performing aperture fitting: 3.849 seconds.
+[J133440-232652_WISE_3.4] Reading in FITS data.
+[J133440-232652_WISE_3.4] Determining properties of map.
+[J133440-232652_WISE_3.4] Determining if (and how) background is significnatly variable.
+[J133440-232652_WISE_3.4] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_WISE_3.4] Performing aperture photometry.
+[J133440-232652_WISE_3.4] Source flux is 8.632e+4 (in map units).
+[J133440-232652_WISE_3.4] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J133440-232652_WISE_3.4] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 6 could be placed); switching to aperture extrapolation.
+[J133440-232652_WISE_3.4] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J133440-232652_WISE_3.4] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_WISE_3.4] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J133440-232652_WISE_3.4] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_WISE_3.4] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J133440-232652_WISE_3.4] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_WISE_3.4] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J133440-232652_WISE_3.4] Aperture noise from current random apertures is 785.7 (in map units).
+[J133440-232652_WISE_3.4] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J133440-232652_WISE_3.4] Aperture noise from current random apertures is 433.9 (in map units).
+[J133440-232652_WISE_3.4] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J133440-232652_WISE_3.4] Aperture noise from current random apertures is 176.2 (in map units).
+[J133440-232652_WISE_3.4] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J133440-232652_WISE_3.4] Aperture noise from current random apertures is 200.9 (in map units).
+[J133440-232652_WISE_3.4] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J133440-232652_WISE_3.4] Aperture noise from current random apertures is 83.35 (in map units).
+[J133440-232652_WISE_3.4] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J133440-232652_WISE_3.4] Aperture noise from current random apertures is 73.51 (in map units).
+[J133440-232652_WISE_3.4] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J133440-232652_WISE_3.4] Aperture noise from current random apertures is 41.09 (in map units).
+[J133440-232652_WISE_3.4] Finding aperture noise for mini-apertures of radius 2.4883 pixels.
+[J133440-232652_WISE_3.4] Aperture noise from current random apertures is 37.57 (in map units).
+[J133440-232652_WISE_3.4] Finding aperture noise for mini-apertures of radius 2.0736 pixels.
+[J133440-232652_WISE_3.4] Aperture noise from current random apertures is 12.31 (in map units).
+[J133440-232652_WISE_3.4] Finding aperture noise for mini-apertures of radius 1.7279 pixels.
+[J133440-232652_WISE_3.4] Aperture noise from current random apertures is 23.31 (in map units).
+[J133440-232652_WISE_3.4] Final aperture noise is 4047 (in map units).
+[J133440-232652_WISE_3.4] Calibration uncertainty is 2503 (in map units).
+[J133440-232652_WISE_3.4] Final source flux and uncertainty is 8.632e+4 +/- 4759 (in map units).
+[J133440-232652_WISE_22] Reading in FITS data.
+[J133440-232652_WISE_22] Determining properties of map.
+[J133440-232652_WISE_22] Determining if (and how) background is significnatly variable.
+[J133440-232652_WISE_22] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_WISE_22] Performing aperture photometry.
+[J133440-232652_WISE_22] Source flux is 3.726e+7 (in map units).
+[J133440-232652_WISE_22] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J133440-232652_WISE_22] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 6 could be placed); switching to aperture extrapolation.
+[J133440-232652_WISE_22] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J133440-232652_WISE_22] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_WISE_22] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J133440-232652_WISE_22] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_WISE_22] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J133440-232652_WISE_22] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_WISE_22] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J133440-232652_WISE_22] Aperture noise from current random apertures is 1.165e+5 (in map units).
+[J133440-232652_WISE_22] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J133440-232652_WISE_22] Aperture noise from current random apertures is 1.015e+5 (in map units).
+[J133440-232652_WISE_22] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J133440-232652_WISE_22] Aperture noise from current random apertures is 7.696e+4 (in map units).
+[J133440-232652_WISE_22] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J133440-232652_WISE_22] Aperture noise from current random apertures is 7.429e+4 (in map units).
+[J133440-232652_WISE_22] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J133440-232652_WISE_22] Aperture noise from current random apertures is 5.252e+4 (in map units).
+[J133440-232652_WISE_22] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J133440-232652_WISE_22] Aperture noise from current random apertures is 4.593e+4 (in map units).
+[J133440-232652_WISE_22] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J133440-232652_WISE_22] Aperture noise from current random apertures is 3.506e+4 (in map units).
+[J133440-232652_WISE_22] Finding aperture noise for mini-apertures of radius 2.4883 pixels.
+[J133440-232652_WISE_22] Aperture noise from current random apertures is 2.567e+4 (in map units).
+[J133440-232652_WISE_22] Finding aperture noise for mini-apertures of radius 2.0736 pixels.
+[J133440-232652_WISE_22] Aperture noise from current random apertures is 1.966e+4 (in map units).
+[J133440-232652_WISE_22] Finding aperture noise for mini-apertures of radius 1.7279 pixels.
+[J133440-232652_WISE_22] Aperture noise from current random apertures is 1.441e+4 (in map units).
+[J133440-232652_WISE_22] Final aperture noise is 2.740e+5 (in map units).
+[J133440-232652_WISE_22] Calibration uncertainty is 2.086e+6 (in map units).
+[J133440-232652_WISE_22] Final source flux and uncertainty is 3.726e+7 +/- 2.104e+6 (in map units).
+[J133440-232652_DECaLS_z] Reading in FITS data.
+[J133440-232652_DECaLS_z] Determining properties of map.
+[J133440-232652_DECaLS_z] Determining if (and how) background is significnatly variable.
+[J133440-232652_DECaLS_z] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_DECaLS_z] Performing aperture photometry.
+[J133440-232652_DECaLS_z] Source flux is 7072 (in map units).
+[J133440-232652_DECaLS_z] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J133440-232652_DECaLS_z] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 7 could be placed); switching to aperture extrapolation.
+[J133440-232652_DECaLS_z] Finding aperture noise for mini-apertures of radius 79.496 pixels.
+[J133440-232652_DECaLS_z] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_DECaLS_z] Finding aperture noise for mini-apertures of radius 66.247 pixels.
+[J133440-232652_DECaLS_z] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_DECaLS_z] Finding aperture noise for mini-apertures of radius 55.206 pixels.
+[J133440-232652_DECaLS_z] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_DECaLS_z] Finding aperture noise for mini-apertures of radius 46.005 pixels.
+[J133440-232652_DECaLS_z] Aperture noise from current random apertures is 37.07 (in map units).
+[J133440-232652_DECaLS_z] Finding aperture noise for mini-apertures of radius 38.337 pixels.
+[J133440-232652_DECaLS_z] Aperture noise from current random apertures is 23.60 (in map units).
+[J133440-232652_DECaLS_z] Finding aperture noise for mini-apertures of radius 31.947 pixels.
+[J133440-232652_DECaLS_z] Aperture noise from current random apertures is 12.02 (in map units).
+[J133440-232652_DECaLS_z] Finding aperture noise for mini-apertures of radius 26.623 pixels.
+[J133440-232652_DECaLS_z] Aperture noise from current random apertures is 9.587 (in map units).
+[J133440-232652_DECaLS_z] Finding aperture noise for mini-apertures of radius 22.186 pixels.
+[J133440-232652_DECaLS_z] Aperture noise from current random apertures is 6.227 (in map units).
+[J133440-232652_DECaLS_z] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J133440-232652_DECaLS_z] Aperture noise from current random apertures is 4.709 (in map units).
+[J133440-232652_DECaLS_z] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J133440-232652_DECaLS_z] Aperture noise from current random apertures is 3.789 (in map units).
+[J133440-232652_DECaLS_z] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J133440-232652_DECaLS_z] Aperture noise from current random apertures is 2.073 (in map units).
+[J133440-232652_DECaLS_z] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J133440-232652_DECaLS_z] Aperture noise from current random apertures is 1.766 (in map units).
+[J133440-232652_DECaLS_z] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J133440-232652_DECaLS_z] Aperture noise from current random apertures is 1.512 (in map units).
+[J133440-232652_DECaLS_z] Final aperture noise is 158.4 (in map units).
+[J133440-232652_DECaLS_z] Calibration uncertainty is 70.72 (in map units).
+[J133440-232652_DECaLS_z] Final source flux and uncertainty is 7072 +/- 173.5 (in map units).
+[J133440-232652_WISE_4.6] Reading in FITS data.
+[J133440-232652_WISE_4.6] Determining properties of map.
+[J133440-232652_WISE_4.6] Determining if (and how) background is significnatly variable.
+[J133440-232652_WISE_4.6] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_WISE_4.6] Performing aperture photometry.
+[J133440-232652_WISE_4.6] Source flux is 1.294e+5 (in map units).
+[J133440-232652_WISE_4.6] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J133440-232652_WISE_4.6] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 7 could be placed); switching to aperture extrapolation.
+[J133440-232652_WISE_4.6] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J133440-232652_WISE_4.6] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_WISE_4.6] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J133440-232652_WISE_4.6] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_WISE_4.6] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J133440-232652_WISE_4.6] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_WISE_4.6] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J133440-232652_WISE_4.6] Aperture noise from current random apertures is 659.2 (in map units).
+[J133440-232652_WISE_4.6] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J133440-232652_WISE_4.6] Aperture noise from current random apertures is 600.1 (in map units).
+[J133440-232652_WISE_4.6] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J133440-232652_WISE_4.6] Aperture noise from current random apertures is 309.7 (in map units).
+[J133440-232652_WISE_4.6] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J133440-232652_WISE_4.6] Aperture noise from current random apertures is 164.1 (in map units).
+[J133440-232652_WISE_4.6] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J133440-232652_WISE_4.6] Aperture noise from current random apertures is 141.2 (in map units).
+[J133440-232652_WISE_4.6] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J133440-232652_WISE_4.6] Aperture noise from current random apertures is 94.00 (in map units).
+[J133440-232652_WISE_4.6] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J133440-232652_WISE_4.6] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_WISE_4.6] Finding aperture noise for mini-apertures of radius 2.4883 pixels.
+[J133440-232652_WISE_4.6] Aperture noise from current random apertures is 52.24 (in map units).
+[J133440-232652_WISE_4.6] Finding aperture noise for mini-apertures of radius 2.0736 pixels.
+[J133440-232652_WISE_4.6] Aperture noise from current random apertures is 41.14 (in map units).
+[J133440-232652_WISE_4.6] Finding aperture noise for mini-apertures of radius 1.7279 pixels.
+[J133440-232652_WISE_4.6] Aperture noise from current random apertures is 20.73 (in map units).
+[J133440-232652_WISE_4.6] Finding aperture noise for mini-apertures of radius 1.44 pixels.
+[J133440-232652_WISE_4.6] Aperture noise from current random apertures is 17.69 (in map units).
+[J133440-232652_WISE_4.6] Final aperture noise is 3130 (in map units).
+[J133440-232652_WISE_4.6] Calibration uncertainty is 4398 (in map units).
+[J133440-232652_WISE_4.6] Final source flux and uncertainty is 1.294e+5 +/- 5398 (in map units).
+[J133440-232652_GALEX_FUV] Reading in FITS data.
+[J133440-232652_GALEX_FUV] Determining properties of map.
+[J133440-232652_GALEX_FUV] Determining if (and how) background is significnatly variable.
+[J133440-232652_GALEX_FUV] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_GALEX_FUV] Performing aperture photometry.
+[J133440-232652_GALEX_FUV] Source flux is 4.587 (in map units).
+[J133440-232652_GALEX_FUV] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J133440-232652_GALEX_FUV] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 7 could be placed); switching to aperture extrapolation.
+[J133440-232652_GALEX_FUV] Finding aperture noise for mini-apertures of radius 31.947 pixels.
+[J133440-232652_GALEX_FUV] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_GALEX_FUV] Finding aperture noise for mini-apertures of radius 26.623 pixels.
+[J133440-232652_GALEX_FUV] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_GALEX_FUV] Finding aperture noise for mini-apertures of radius 22.186 pixels.
+[J133440-232652_GALEX_FUV] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_GALEX_FUV] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J133440-232652_GALEX_FUV] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_GALEX_FUV] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J133440-232652_GALEX_FUV] Aperture noise from current random apertures is 0.1728 (in map units).
+[J133440-232652_GALEX_FUV] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J133440-232652_GALEX_FUV] Aperture noise from current random apertures is 0.1369 (in map units).
+[J133440-232652_GALEX_FUV] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J133440-232652_GALEX_FUV] Aperture noise from current random apertures is 0.09446 (in map units).
+[J133440-232652_GALEX_FUV] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J133440-232652_GALEX_FUV] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_GALEX_FUV] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J133440-232652_GALEX_FUV] Aperture noise from current random apertures is 0.04875 (in map units).
+[J133440-232652_GALEX_FUV] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J133440-232652_GALEX_FUV] Aperture noise from current random apertures is 0.03651 (in map units).
+[J133440-232652_GALEX_FUV] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J133440-232652_GALEX_FUV] Aperture noise from current random apertures is 0.02456 (in map units).
+[J133440-232652_GALEX_FUV] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J133440-232652_GALEX_FUV] Aperture noise from current random apertures is 0.02109 (in map units).
+[J133440-232652_GALEX_FUV] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J133440-232652_GALEX_FUV] Aperture noise from current random apertures is 0.01641 (in map units).
+[J133440-232652_GALEX_FUV] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J133440-232652_GALEX_FUV] Aperture noise from current random apertures is 0.01334 (in map units).
+[J133440-232652_GALEX_FUV] Finding aperture noise for mini-apertures of radius 2.4883 pixels.
+[J133440-232652_GALEX_FUV] Aperture noise from current random apertures is 9.727e-3 (in map units).
+[J133440-232652_GALEX_FUV] Final aperture noise is 0.6262 (in map units).
+[J133440-232652_GALEX_FUV] Calibration uncertainty is 0.2064 (in map units).
+[J133440-232652_GALEX_FUV] Final source flux and uncertainty is 4.587 +/- 0.6593 (in map units).
+[J133440-232652_DECaLS_r] Reading in FITS data.
+[J133440-232652_DECaLS_r] Determining properties of map.
+[J133440-232652_DECaLS_r] Determining if (and how) background is significnatly variable.
+[J133440-232652_DECaLS_r] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_DECaLS_r] Performing aperture photometry.
+[J133440-232652_DECaLS_r] Source flux is 4945 (in map units).
+[J133440-232652_DECaLS_r] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J133440-232652_DECaLS_r] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 8 could be placed); switching to aperture extrapolation.
+[J133440-232652_DECaLS_r] Finding aperture noise for mini-apertures of radius 79.496 pixels.
+[J133440-232652_DECaLS_r] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_DECaLS_r] Finding aperture noise for mini-apertures of radius 66.247 pixels.
+[J133440-232652_DECaLS_r] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_DECaLS_r] Finding aperture noise for mini-apertures of radius 55.206 pixels.
+[J133440-232652_DECaLS_r] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_DECaLS_r] Finding aperture noise for mini-apertures of radius 46.005 pixels.
+[J133440-232652_DECaLS_r] Aperture noise from current random apertures is 16.24 (in map units).
+[J133440-232652_DECaLS_r] Finding aperture noise for mini-apertures of radius 38.337 pixels.
+[J133440-232652_DECaLS_r] Aperture noise from current random apertures is 7.871 (in map units).
+[J133440-232652_DECaLS_r] Finding aperture noise for mini-apertures of radius 31.947 pixels.
+[J133440-232652_DECaLS_r] Aperture noise from current random apertures is 4.553 (in map units).
+[J133440-232652_DECaLS_r] Finding aperture noise for mini-apertures of radius 26.623 pixels.
+[J133440-232652_DECaLS_r] Aperture noise from current random apertures is 3.640 (in map units).
+[J133440-232652_DECaLS_r] Finding aperture noise for mini-apertures of radius 22.186 pixels.
+[J133440-232652_DECaLS_r] Aperture noise from current random apertures is 1.908 (in map units).
+[J133440-232652_DECaLS_r] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J133440-232652_DECaLS_r] Aperture noise from current random apertures is 1.325 (in map units).
+[J133440-232652_DECaLS_r] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J133440-232652_DECaLS_r] Aperture noise from current random apertures is 0.9020 (in map units).
+[J133440-232652_DECaLS_r] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J133440-232652_DECaLS_r] Aperture noise from current random apertures is 0.4345 (in map units).
+[J133440-232652_DECaLS_r] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J133440-232652_DECaLS_r] Aperture noise from current random apertures is 0.7373 (in map units).
+[J133440-232652_DECaLS_r] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J133440-232652_DECaLS_r] Aperture noise from current random apertures is 0.3257 (in map units).
+[J133440-232652_DECaLS_r] Final aperture noise is 82.70 (in map units).
+[J133440-232652_DECaLS_r] Calibration uncertainty is 49.45 (in map units).
+[J133440-232652_DECaLS_r] Final source flux and uncertainty is 4945 +/- 96.36 (in map units).
+[J133440-232652_GALEX_NUV] Reading in FITS data.
+[J133440-232652_GALEX_NUV] Determining properties of map.
+[J133440-232652_GALEX_NUV] Determining if (and how) background is significnatly variable.
+[J133440-232652_GALEX_NUV] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_GALEX_NUV] Performing aperture photometry.
+[J133440-232652_GALEX_NUV] Source flux is 9.984 (in map units).
+[J133440-232652_GALEX_NUV] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J133440-232652_GALEX_NUV] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 7 could be placed); switching to aperture extrapolation.
+[J133440-232652_GALEX_NUV] Finding aperture noise for mini-apertures of radius 31.947 pixels.
+[J133440-232652_GALEX_NUV] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_GALEX_NUV] Finding aperture noise for mini-apertures of radius 26.623 pixels.
+[J133440-232652_GALEX_NUV] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_GALEX_NUV] Finding aperture noise for mini-apertures of radius 22.186 pixels.
+[J133440-232652_GALEX_NUV] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_GALEX_NUV] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J133440-232652_GALEX_NUV] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_GALEX_NUV] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J133440-232652_GALEX_NUV] Aperture noise from current random apertures is 0.1986 (in map units).
+[J133440-232652_GALEX_NUV] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J133440-232652_GALEX_NUV] Aperture noise from current random apertures is 0.1576 (in map units).
+[J133440-232652_GALEX_NUV] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J133440-232652_GALEX_NUV] Aperture noise from current random apertures is 0.1165 (in map units).
+[J133440-232652_GALEX_NUV] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J133440-232652_GALEX_NUV] Aperture noise from current random apertures is 0.09090 (in map units).
+[J133440-232652_GALEX_NUV] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J133440-232652_GALEX_NUV] Aperture noise from current random apertures is 0.07482 (in map units).
+[J133440-232652_GALEX_NUV] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J133440-232652_GALEX_NUV] Aperture noise from current random apertures is 0.06982 (in map units).
+[J133440-232652_GALEX_NUV] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J133440-232652_GALEX_NUV] Aperture noise from current random apertures is 0.06170 (in map units).
+[J133440-232652_GALEX_NUV] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J133440-232652_GALEX_NUV] Aperture noise from current random apertures is 0.04427 (in map units).
+[J133440-232652_GALEX_NUV] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J133440-232652_GALEX_NUV] Aperture noise from current random apertures is 0.03634 (in map units).
+[J133440-232652_GALEX_NUV] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J133440-232652_GALEX_NUV] Aperture noise from current random apertures is 0.03162 (in map units).
+[J133440-232652_GALEX_NUV] Final aperture noise is 0.4661 (in map units).
+[J133440-232652_GALEX_NUV] Calibration uncertainty is 0.2696 (in map units).
+[J133440-232652_GALEX_NUV] Final source flux and uncertainty is 9.984 +/- 0.5385 (in map units).
+[J133440-232652_WISE_12] Reading in FITS data.
+[J133440-232652_WISE_12] Determining properties of map.
+[J133440-232652_WISE_12] Determining if (and how) background is significnatly variable.
+[J133440-232652_WISE_12] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_WISE_12] Performing aperture photometry.
+[J133440-232652_WISE_12] Source flux is 3.003e+6 (in map units).
+[J133440-232652_WISE_12] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J133440-232652_WISE_12] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 7 could be placed); switching to aperture extrapolation.
+[J133440-232652_WISE_12] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J133440-232652_WISE_12] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_WISE_12] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J133440-232652_WISE_12] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_WISE_12] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J133440-232652_WISE_12] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_WISE_12] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J133440-232652_WISE_12] Aperture noise from current random apertures is 1.046e+4 (in map units).
+[J133440-232652_WISE_12] Finding aperture noise for mini-apertures of radius 7.4300 pixels.
+[J133440-232652_WISE_12] Aperture noise from current random apertures is 7371 (in map units).
+[J133440-232652_WISE_12] Finding aperture noise for mini-apertures of radius 6.1917 pixels.
+[J133440-232652_WISE_12] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_WISE_12] Finding aperture noise for mini-apertures of radius 5.1597 pixels.
+[J133440-232652_WISE_12] Aperture noise from current random apertures is 4398 (in map units).
+[J133440-232652_WISE_12] Finding aperture noise for mini-apertures of radius 4.2998 pixels.
+[J133440-232652_WISE_12] Aperture noise from current random apertures is 3391 (in map units).
+[J133440-232652_WISE_12] Finding aperture noise for mini-apertures of radius 3.5831 pixels.
+[J133440-232652_WISE_12] Aperture noise from current random apertures is 2692 (in map units).
+[J133440-232652_WISE_12] Finding aperture noise for mini-apertures of radius 2.9859 pixels.
+[J133440-232652_WISE_12] Aperture noise from current random apertures is 2006 (in map units).
+[J133440-232652_WISE_12] Finding aperture noise for mini-apertures of radius 2.4883 pixels.
+[J133440-232652_WISE_12] Aperture noise from current random apertures is 1844 (in map units).
+[J133440-232652_WISE_12] Finding aperture noise for mini-apertures of radius 2.0736 pixels.
+[J133440-232652_WISE_12] Aperture noise from current random apertures is 1706 (in map units).
+[J133440-232652_WISE_12] Finding aperture noise for mini-apertures of radius 1.7279 pixels.
+[J133440-232652_WISE_12] Aperture noise from current random apertures is 1212 (in map units).
+[J133440-232652_WISE_12] Finding aperture noise for mini-apertures of radius 1.44 pixels.
+[J133440-232652_WISE_12] Aperture noise from current random apertures is 1048 (in map units).
+[J133440-232652_WISE_12] Final aperture noise is 2.547e+4 (in map units).
+[J133440-232652_WISE_12] Calibration uncertainty is 1.382e+5 (in map units).
+[J133440-232652_WISE_12] Final source flux and uncertainty is 3.003e+6 +/- 1.405e+5 (in map units).
+[J133440-232652_DECaLS_g] Reading in FITS data.
+[J133440-232652_DECaLS_g] Determining properties of map.
+[J133440-232652_DECaLS_g] Determining if (and how) background is significnatly variable.
+[J133440-232652_DECaLS_g] Background is not significnatly variable; leaving image unaltered.
+[J133440-232652_DECaLS_g] Performing aperture photometry.
+[J133440-232652_DECaLS_g] Source flux is 2079 (in map units).
+[J133440-232652_DECaLS_g] Estimating aperture noise using full-size randomly-placed sky apertures.
+[J133440-232652_DECaLS_g] Unable to estiamte aperture noise using full-size randomly-placed sky apertures (only 9 could be placed); switching to aperture extrapolation.
+[J133440-232652_DECaLS_g] Finding aperture noise for mini-apertures of radius 79.496 pixels.
+[J133440-232652_DECaLS_g] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_DECaLS_g] Finding aperture noise for mini-apertures of radius 66.247 pixels.
+[J133440-232652_DECaLS_g] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_DECaLS_g] Finding aperture noise for mini-apertures of radius 55.206 pixels.
+[J133440-232652_DECaLS_g] Unable to place sufficient number of mini-apertures at this radius.
+[J133440-232652_DECaLS_g] Finding aperture noise for mini-apertures of radius 46.005 pixels.
+[J133440-232652_DECaLS_g] Aperture noise from current random apertures is 12.13 (in map units).
+[J133440-232652_DECaLS_g] Finding aperture noise for mini-apertures of radius 38.337 pixels.
+[J133440-232652_DECaLS_g] Aperture noise from current random apertures is 4.175 (in map units).
+[J133440-232652_DECaLS_g] Finding aperture noise for mini-apertures of radius 31.947 pixels.
+[J133440-232652_DECaLS_g] Aperture noise from current random apertures is 3.670 (in map units).
+[J133440-232652_DECaLS_g] Finding aperture noise for mini-apertures of radius 26.623 pixels.
+[J133440-232652_DECaLS_g] Aperture noise from current random apertures is 1.918 (in map units).
+[J133440-232652_DECaLS_g] Finding aperture noise for mini-apertures of radius 22.186 pixels.
+[J133440-232652_DECaLS_g] Aperture noise from current random apertures is 1.353 (in map units).
+[J133440-232652_DECaLS_g] Finding aperture noise for mini-apertures of radius 18.488 pixels.
+[J133440-232652_DECaLS_g] Aperture noise from current random apertures is 0.9507 (in map units).
+[J133440-232652_DECaLS_g] Finding aperture noise for mini-apertures of radius 15.407 pixels.
+[J133440-232652_DECaLS_g] Aperture noise from current random apertures is 0.5461 (in map units).
+[J133440-232652_DECaLS_g] Finding aperture noise for mini-apertures of radius 12.839 pixels.
+[J133440-232652_DECaLS_g] Aperture noise from current random apertures is 0.4335 (in map units).
+[J133440-232652_DECaLS_g] Finding aperture noise for mini-apertures of radius 10.699 pixels.
+[J133440-232652_DECaLS_g] Aperture noise from current random apertures is 0.3695 (in map units).
+[J133440-232652_DECaLS_g] Finding aperture noise for mini-apertures of radius 8.9161 pixels.
+[J133440-232652_DECaLS_g] Aperture noise from current random apertures is 0.2595 (in map units).
+[J133440-232652_DECaLS_g] Final aperture noise is 56.12 (in map units).
+[J133440-232652_DECaLS_g] Calibration uncertainty is 20.79 (in map units).
+[J133440-232652_DECaLS_g] Final source flux and uncertainty is 2079 +/- 59.84 (in map units).
+[J133440-232652] Writing photometry to file.
+[J133440-232652] Time taken performing actual photometry: 245.0 seconds.
+[J133440-232652] Total time taken for souce: 248.9 seconds.
+[J133440-232652] CAAPR estimated completion at: 07:39:48 Tue 08 Dec 2026.
+CAAPR-GALAXY J133440-232652 ok 249.1 s exceptions=0
+CAAPR-DONE
